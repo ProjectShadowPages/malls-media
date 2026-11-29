@@ -28,3 +28,4 @@
   disabled from chat (permission) -> STOP.md guards it. All Metricool posts of 28.11. set to draft (FB, Threads, Bluesky,
   Pinterest, YouTube). Next step: dispute at Appeals Centre Europe (text in automation/appeal-ace.md).
 2026-11-29 STOPPED (automation/STOP.md)
+- 2026-11-29 09:24 CHAT: Lars submitted GDPR access request (Art. 15) to Meta DPO via privacy rights portal (email lars.rotthaus+malls@gmail.com, user malls_oftheworld). Waiting for Meta's e-mail; reply with automation/dsgvo-anfrage-meta.md text + screenshots. Deadline for Meta: 1 month (~29.12.2026). Appeals Centre Europe dispute filed 28.11.

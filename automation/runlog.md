@@ -30,3 +30,4 @@
 2026-11-29 STOPPED (automation/STOP.md)
 - 2026-11-29 09:24 CHAT: Lars submitted GDPR access request (Art. 15) to Meta DPO via privacy rights portal (email lars.rotthaus+malls@gmail.com, user malls_oftheworld). Waiting for Meta's e-mail; reply with automation/dsgvo-anfrage-meta.md text + screenshots. Deadline for Meta: 1 month (~29.12.2026). Appeals Centre Europe dispute filed 28.11.
 - 2026-11-30 11:00 CHAT: Lars submitted DSA complaint to Bundesnetzagentur (DSC portal, 4 attachments, Online-User, contact only via DSC).
+- 2026-12-01 CHAT: DSC/Bundesnetzagentur confirmed complaint, Vorgangsnummer DSA-261200097 (processing up to 10 months; additions only via dsc.bund.de/Nachtrag; no status inquiries).

@@ -32,3 +32,4 @@
 - 2026-11-30 11:00 CHAT: Lars submitted DSA complaint to Bundesnetzagentur (DSC portal, 4 attachments, Online-User, contact only via DSC).
 - 2026-12-01 CHAT: DSC/Bundesnetzagentur confirmed complaint, Vorgangsnummer DSA-261200097 (processing up to 10 months; additions only via dsc.bund.de/Nachtrag; no status inquiries).
 - 2026-12-02 08:35 CHAT: LITE mode approved by Lars (YouTube Short + 1 Pinterest pin + 1 Bluesky post per day, nothing on Meta; new mall every day). 03.12.: Jewel Changi (pin 450570167 14:49, bluesky 450570176 15:19, youtube 450570196 15:49, pinLink -> YouTube). Daily LITE trigger trig_01RKx1UgTmmE8afuz8ahHWQQ 19:37 (first new mall for 04.12.).
+- 2026-12-03 | LITE | already scheduled (step 0): Jewel Changi Airport (Singapore) pin 450570167 14:49, bluesky 450570176 15:19, youtube 450570196 15:49 (all non-draft, created in chat 02.12.) | nothing new scheduled; old Avenues IG+FB 436417766 (15:00) is still draft | check: n/a | OK (run 02.12. 19:38)

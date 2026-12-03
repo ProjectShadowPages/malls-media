@@ -356,7 +356,7 @@ def content_number(m, idx, n, kicker, head, body):
     if mt:
         num = mt.group(0).strip(); size = 220
         while size > 110 and d.textlength(num, font=font("ExtraBold", size)) > W - 2*M: size -= 10
-        d.text((M - 6, y), num, font=font("ExtraBold", size), fill=acc); y += int(size * 1.12)
+        d.text((M - 6, y), num, font=font("ExtraBold", size), fill=acc); y += int(size * (1.24 if "," in num else 1.12))  # comma descender
         hf = font("ExtraBold", 60)
         for l in wrap(d, head, hf, W - 2*M)[:3]:
             d.text((M, y), l, font=hf, fill=WHITE); y += 72

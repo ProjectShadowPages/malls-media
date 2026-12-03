@@ -275,6 +275,11 @@
       "name": "Jewel Changi Airport",
       "city": "Singapore",
       "country": "Singapore"
+    },
+    {
+      "name": "American Dream",
+      "city": "East Rutherford",
+      "country": "USA"
     }
   ]
 }

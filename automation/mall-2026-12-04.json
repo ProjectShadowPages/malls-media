@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-04",
+  "slug": "americandream",
+  "name": "American Dream",
+  "city": "East Rutherford",
+  "country": "USA",
+  "flag": "usa",
+  "accent": [
+    255,
+    111,
+    97
+  ],
+  "icon": "roof",
+  "cover": [
+    "ROLLER",
+    "COASTERS AND",
+    "*A SKI SLOPE",
+    "INSIDE A MALL"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A 3 million sq ft mall",
+      [
+        "Opened in 2019 in New Jersey",
+        "2nd largest mall in the USA",
+        "70% fun, 30% shops at opening",
+        "And it snows inside →"
+      ]
+    ],
+    [
+      "BIG SNOW",
+      "5,500 tons of snow indoors",
+      [
+        "Big Snow, 16 storeys tall, was North America's first indoor ski park. Its real snow is kept at 28°F (-2°C) all year.",
+        "And the water park makes waves →"
+      ]
+    ],
+    [
+      "WATER PARK",
+      "A 1.5-acre indoor wave pool",
+      [
+        "DreamWorks Water Park opened in 2020. Its wave pool covers 1.5 acres and holds 1.5 million US gallons of water.",
+        "Then there's a 121.5° drop →"
+      ]
+    ],
+    [
+      "THEME PARK",
+      "A coaster drop of 121.5 degrees",
+      [
+        "Nickelodeon Universe opened with more than 35 rides. The TMNT Shellraiser drops at 121.5 degrees: steeper than straight down.",
+        "Getting here took years →"
+      ]
+    ],
+    [
+      "THE LONG WAY",
+      "It took 16 years to open",
+      [
+        "Proposed in 2003 as Meadowlands Xanadu, the project stalled several times and changed owners. It finally opened on 25 October 2019."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/American_Dream_Mall_Nickelodeon_New_Jersey_%2852713318583%29.jpg",
+    "credit": "Photo: Anthony Quintano / Wikimedia Commons, CC BY 2.0"
+  },
+  "caption": "The mall near New York City with a real ski slope inside 🇺🇸\n\nAmerican Dream in New Jersey has 5,500 tons of real snow, a 1.5-acre indoor wave pool and a theme park with more than 35 rides. Shopping comes second: at opening, 70% of the mall was entertainment.\n\nSki, swim or ride first? 👇\n\n#mallsoftheworld #americandream #newjersey #indoorskiing #nyc",
+  "address": "American Dream\n1 American Dream Way, East Rutherford, NJ 07073, USA",
+  "sources": [
+    "https://en.wikipedia.org/wiki/American_Dream_Meadowlands",
+    "https://en.wikipedia.org/wiki/Big_Snow_American_Dream",
+    "https://en.wikipedia.org/wiki/DreamWorks_Water_Park",
+    "https://news.yahoo.com/american-dream-just-opened-north-163135972.html",
+    "https://www.timeout.com/newyork/news/north-americas-first-ever-indoor-ski-slope-is-now-open-just-outside-nyc-120619",
+    "https://commons.wikimedia.org/wiki/File:American_Dream_Mall_Nickelodeon_New_Jersey_(52713318583).jpg"
+  ]
+}

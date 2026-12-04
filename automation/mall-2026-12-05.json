@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-05",
+  "slug": "tamananggrek",
+  "name": "Mall Taman Anggrek",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "flag": {"h": [[206, 17, 38], [255, 255, 255]]},
+  "accent": [0, 170, 160],
+  "icon": "gem",
+  "cover": ["A MALL WITH", "*AN ICE RINK", "IN THE TROPICS"],
+  "slides": [
+    ["QUICK FACTS", "Jakarta's mall of records", [
+      "Opened in August 1996",
+      "7 retail floors",
+      "Part of a complex with 8 condo towers",
+      "The rink came a year later →"
+    ]],
+    ["SKYRINK", "Skating since 1997", [
+      "Skyrink Jakarta opened in August 1997. Its 1,240 m² rink is called Southeast Asia's oldest running indoor ice rink.",
+      "Outside, the walls light up →"
+    ]],
+    ["LED FACADE", "Its walls set a Guinness record", [
+      "The LED facade covers 8,675.3 m². Finished in 2012, it held the Guinness record for the largest illuminated LED facade.",
+      "It was once a regional giant →"
+    ]],
+    ["1996–2003", "Southeast Asia's biggest", [
+      "When it opened in 1996, it was the largest shopping centre in Southeast Asia, until Berjaya Times Square opened in Kuala Lumpur in 2003.",
+      "And the name hides a garden →"
+    ]],
+    ["THE NAME", "Built where orchids grew", [
+      "Taman Anggrek means orchid garden: one stood on this site before the mall. In 2022, IKEA opened its first Indonesian city store here."
+    ]]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Skyrink_Mall_Taman_Anggrek_%282024%29.jpg",
+    "credit": "Photo: Medelam / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "The Jakarta shopping mall with what's called Southeast Asia's oldest running indoor ice rink 🇮🇩\n\nMall Taman Anggrek opened in 1996 as the largest shopping centre in Southeast Asia. A year later came Skyrink. In 2012 its LED facade set a Guinness record.\n\nWould you go skating here? 👇\n\n#mallsoftheworld #jakarta #indonesia #iceskating #shoppingmall",
+  "address": "Mall Taman Anggrek\nJl. Letjen S. Parman Kav. 21, Grogol Petamburan, West Jakarta, Indonesia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mall_Taman_Anggrek",
+    "https://www.thejakartapost.com/life/2020/01/15/here-are-the-five-biggest-shopping-malls-in-indonesia",
+    "https://www.campaignasia.com/article/jakarta-shopping-mall-creates-worlds-largest-led-facade/311873",
+    "https://commons.wikimedia.org/wiki/File:Skyrink_Mall_Taman_Anggrek_(2024).jpg"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-06",
+  "slug": "newsouthchina",
+  "name": "New South China Mall",
+  "city": "Dongguan",
+  "country": "China",
+  "flag": "china",
+  "accent": [
+    255,
+    111,
+    97
+  ],
+  "icon": "wave",
+  "cover": [
+    "A GIANT MALL",
+    "THAT STOOD",
+    "*99% EMPTY"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "The world's largest in 2005",
+      [
+        "Opened in 2005 in Dongguan",
+        "892,000 m² of total area",
+        "Space for up to 2,350 stores",
+        "Built by a noodle billionaire →"
+      ]
+    ],
+    [
+      "THE BUILDER",
+      "The instant noodle king's dream",
+      [
+        "Hu Guirong became a billionaire selling instant noodles. His mall cost around $1.3 billion.",
+        "Then the tenants never came →"
+      ]
+    ],
+    [
+      "2008",
+      "A mega mall waiting for tenants",
+      [
+        "It was built on a former farm, miles from central Dongguan, with almost no public transport. In 2008, over 99% of its stores were still vacant.",
+        "And it was built to dazzle →"
+      ]
+    ],
+    [
+      "SEVEN ZONES",
+      "Gondolas on a 2.1 km canal",
+      [
+        "Zones copy Amsterdam, Paris, Rome, Venice, Egypt, the Caribbean and California, with a 25 m Arc de Triomphe replica.",
+        "So did it ever fill up? →"
+      ]
+    ],
+    [
+      "THE COMEBACK",
+      "Ghost mall no more?",
+      [
+        "A 2019 renovation added night markets. In 2020, China Times reported 91% occupancy. Footage from 2024 still shows large empty areas upstairs."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/NewSouthChinaMall-Court.jpg",
+    "credit": "Photo: David290 / Wikimedia Commons, public domain"
+  },
+  "caption": "The Dongguan mega mall built for 2,350 shops that stood over 99% empty 🇨🇳\n\nNew South China Mall opened in 2005 as the world's largest mall, with a 2.1 km canal and gondolas. In 2008, over 99% of its stores were still vacant. A 2019 renovation added night markets, and in 2020 China Times reported 91% occupancy.\n\nHave you ever walked through a mall that felt like a ghost town? 👇\n\n#mallsoftheworld #dongguan #china #ghostmall #shoppingmall",
+  "address": "New South China Mall\nNo. 10 Wanjiang Rd, Wanjiang Subdistrict, Dongguan, Guangdong, China",
+  "sources": [
+    "https://en.wikipedia.org/wiki/South_China_Mall",
+    "https://atlasobscura.com/places/new-south-china-mall",
+    "https://commons.wikimedia.org/wiki/File:NewSouthChinaMall-Court.jpg"
+  ]
+}

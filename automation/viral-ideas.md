@@ -14,7 +14,6 @@ Facts here are leads only: always verify on the web before posting.
 - **Weird details:** strange doors, bizarre ads, odd rules. Small, specific, surprising.
 
 ## Mall leads (not yet in malls-list.json)
-- New South China Mall (Dongguan, China) – for years called the world's emptiest mega mall (Venice canals, Paris zone).
 - New World Mall (Bangkok, Thailand) – abandoned mall whose flooded basement filled with fish (check current status).
 - King of Prussia Mall (Pennsylvania, USA) – so big that regulars say they still haven't seen everything.
 

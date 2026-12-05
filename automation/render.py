@@ -99,6 +99,11 @@ def flag(kind, w=300, h=200):
         for k in range(5):
             a = math.radians(-90 + k * 72)
             star(d, px + pr*math.cos(a), py + pr*math.sin(a), h*0.036, WHITE)
+    elif kind == "china":  # red; large gold star + 4 small stars (30x20 grid), each small star points at the big one
+        d.rectangle([0, 0, w, h], fill=(238, 28, 37)); gold = (255, 255, 0); u = w / 30
+        star(d, 5*u, 5*u, 3*u, gold)
+        for sx, sy in ((10, 2), (12, 4), (12, 7), (10, 9)):
+            star(d, sx*u, sy*u, u, gold, rot=math.degrees(math.atan2(5 - sy, 5 - sx)))
     elif kind == "poland":
         d.rectangle([0, h/2, w, h], fill=(220, 20, 60))
     elif kind == "usa":  # 13 stripes, blue canton (7 stripes high, 2/5 wide) with 50 stars (rows of 6 and 5)

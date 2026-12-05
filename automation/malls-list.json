@@ -285,6 +285,11 @@
       "name": "Mall Taman Anggrek",
       "city": "Jakarta",
       "country": "Indonesia"
+    },
+    {
+      "name": "New South China Mall",
+      "city": "Dongguan",
+      "country": "China"
     }
   ]
 }

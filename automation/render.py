@@ -1,5 +1,5 @@
 import math, os, sys
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, os.path.dirname(__file__))
 
 W, H = 1080, 1350
@@ -411,12 +411,25 @@ def cover_top(m, n, photo, lines, credit):
         d.text((66, y), l, font=f, fill=YEL if raw.startswith("*") else WHITE); y += lh
     sub = f"{m['name']} \u00b7 {place(m)}"; sf = font("Medium", 40)
     if d.textlength(sub, font=sf) > W - 140: sub = f"{m['name']} \u00b7 {m['country']}"
-    d.text((70, y + 16), sub, font=sf, fill=(230, 230, 230))
+    sh = Image.new("L", (W, H), 0)  # soft dark shadow behind the place line (readable on bright photos)
+    ImageDraw.Draw(sh).text((70, y + 18), sub, font=sf, fill=255, stroke_width=6, stroke_fill=255)
+    sh = sh.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(v * 0.85))
+    im = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), im, sh); d = ImageDraw.Draw(im)
+    d.text((70, y + 16), sub, font=sf, fill=(240, 240, 240))
     logo = Image.open(os.path.join(BASE, "logo.png")).convert("RGB").resize((200, 200))
     mk = Image.new("L", (200, 200), 0); ImageDraw.Draw(mk).ellipse((0, 0, 199, 199), fill=255)
     im.paste(logo, (55, H - 260), mk)
     fl = flag(m["flag"], 150, 100); im.paste(fl, (285, H - 210))
-    if credit: d.text((470, H - 150), credit[:60], font=font("Medium", 22), fill=(190, 190, 190))
+    if credit:  # shrink (min 17 px), then wrap at " / ", so the credit never runs off the right edge
+        cs = 22
+        while cs > 17 and d.textlength(credit, font=font("Medium", cs)) > W - 470 - 30: cs -= 1
+        cf = font("Medium", cs)
+        if d.textlength(credit, font=cf) <= W - 470 - 30:
+            d.text((470, H - 150), credit, font=cf, fill=(190, 190, 190))
+        else:
+            a, _, b = credit.partition(" / ")
+            d.text((470, H - 162), a + " /", font=cf, fill=(190, 190, 190))
+            d.text((470, H - 136), b, font=cf, fill=(190, 190, 190))
     s = font("ExtraBold", 34); t = "SWIPE  \u2192"
     d.text((W - 70 - d.textlength(t, font=s), H - 90), t, font=s, fill=WHITE)
     return im

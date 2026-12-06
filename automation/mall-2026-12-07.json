@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "slug": "pommeraye",
+  "name": "Passage Pommeraye",
+  "city": "Nantes",
+  "country": "France",
+  "flag": {
+    "v": [
+      [
+        0,
+        35,
+        149
+      ],
+      [
+        255,
+        255,
+        255
+      ],
+      [
+        237,
+        41,
+        57
+      ]
+    ]
+  },
+  "accent": [
+    150,
+    110,
+    230
+  ],
+  "icon": "roof",
+  "cover": [
+    "AN 1843 ARCADE",
+    "THAT BECAME",
+    "*A FILM STAR"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Opened on 4 July 1843",
+      [
+        "Built from 1840 to 1843 in Nantes",
+        "Architects: Buron and Durand-Gasselin",
+        "27 shops today",
+        "Historic monument since 1976",
+        "But who was Pommeraye? →"
+      ]
+    ],
+    [
+      "THE NAME",
+      "Named after a notary",
+      [
+        "Notary Louis Pommeraye set up a group of shareholders to pay for the arcade. Two Protestant architects designed it.",
+        "But the site had a steep problem →"
+      ]
+    ],
+    [
+      "THE SLOPE",
+      "A 9.4 m climb indoors",
+      [
+        "Its two entrances, on Rue Santeuil and Rue de la Fosse, are 9.40 m apart in height. A grand staircase midway links the levels.",
+        "And statues line the way →"
+      ]
+    ],
+    [
+      "THE STATUES",
+      "Geniuses of art and trade",
+      [
+        "Jean Debay's statues show the geniuses of Fine Arts, Sciences, Industry, Trade, Agriculture, Navy and the Four Seasons.",
+        "Then the film cameras came →"
+      ]
+    ],
+    [
+      "ON SCREEN",
+      "Three Jacques Demy films",
+      [
+        "Director Jacques Demy shot scenes here for Lola (1961), The Umbrellas of Cherbourg (1964) and A Room in Town (1982)."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Nantes_-_Passage_Pommeraye_2017_-_01.jpg",
+    "credit": "Photo: François de Dijon / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "The 1843 shopping arcade in Nantes that starred in three Jacques Demy films 🇫🇷\n\nPassage Pommeraye climbs 9.40 m from one street to the other, so a grand staircase lined with statues links its levels. Demy filmed Lola and The Umbrellas of Cherbourg here.\n\nWhich movie set would you most like to walk through? 👇\n\n#mallsoftheworld #nantes #france #passagecouvert #jacquesdemy",
+  "address": "Passage Pommeraye\nRue de la Fosse, 44000 Nantes, France",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Passage_Pommeraye",
+    "https://museeprotestant.org/en/notice/le-passage-pommeraye/",
+    "https://www.sncf-connect.com/article/passage-pommeray-cest-du-cinema-104215",
+    "https://levoyageanantes.fr/en/places/passage-pommeraye",
+    "https://commons.wikimedia.org/wiki/File:Nantes_-_Passage_Pommeraye_2017_-_01.jpg"
+  ]
+}

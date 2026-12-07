@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-08",
+  "slug": "terminal21",
+  "name": "Terminal 21",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "flag": "thailand",
+  "accent": [
+    0,
+    180,
+    170
+  ],
+  "icon": "circle",
+  "cover": [
+    "EVERY FLOOR",
+    "IS A",
+    "*DIFFERENT CITY"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Opened in October 2011",
+      [
+        "At the Sukhumvit and Asok junction",
+        "9 levels, some 600 small shops and food outlets",
+        "Named after Soi Sukhumvit 21",
+        "So why the airport signs? →"
+      ]
+    ],
+    [
+      "THE THEME",
+      "Built like an airport",
+      [
+        "The mall is designed after an international airport: arrival and departure boards, and information staff dressed as flight attendants.",
+        "Next stop: the Caribbean →"
+      ]
+    ],
+    [
+      "THE ROUTE",
+      "From the Caribbean to Hollywood",
+      [
+        "Lower ground is the Caribbean. Then Rome, Paris, Tokyo, London, Istanbul and San Francisco, up to Hollywood on floor 6.",
+        "And the escalators are huge →"
+      ]
+    ],
+    [
+      "THE RIDE",
+      "Escalators up to 36 m long",
+      [
+        "Terminal 21 has the longest escalators in Thailand. Higher up, a mini Golden Gate Bridge hangs in the atrium.",
+        "Even the toilets travel →"
+      ]
+    ],
+    [
+      "THE TOILETS",
+      "Toilets worth a photo",
+      [
+        "London's look like a tube platform, Rome's greet you with a Mouth of Truth, and the Caribbean ones sit on a mock pirate ship."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Terminal_21_Level_Paris.jpg",
+    "credit": "Photo: Koudkeu / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "The Bangkok shopping mall where every floor is a different city 🇹🇭\n\nTerminal 21 is built like an airport. Its escalators carry you from the Caribbean through Rome, Paris, Tokyo, London and Istanbul up to Hollywood. Even the toilets play along: London's look like a tube platform.\n\nWhich floor would you land on first? 👇\n\n#mallsoftheworld #bangkok #thailand #terminal21 #sukhumvit",
+  "address": "Terminal 21 Asok\n88 Soi Sukhumvit 19, Khlong Toei Nuea, Watthana, Bangkok 10110, Thailand",
+  "sources": [
+    "https://www.wikiwand.com/en/articles/Terminal21",
+    "https://business.inquirer.net/?p=123589",
+    "https://soranews24.com/2014/10/16/come-for-the-toilets-stay-for-the-food-and-fun-at-bangkoks-airport-themed-mall-terminal-21/",
+    "https://www.phuket101.net/bangkok/terminal-21-shopping-mall-bangkok/",
+    "https://www.timeout.com/bangkok/shopping/terminal21",
+    "https://commons.wikimedia.org/wiki/File:Terminal_21_Level_Paris.jpg"
+  ]
+}

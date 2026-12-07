@@ -36,7 +36,6 @@ Who is big in our niche and what they do:
 ## New mall leads (from this research)
 - The Avenues (Kuwait) - viral open-top glass elevator in the Forum district.
 - Emporium Mall (Lahore, Pakistan) - "better than most malls in Australia" viral reel.
-- Terminal 21 (Bangkok / Korat, Thailand) - every floor themed as a world city.
 - Siam Paragon (Bangkok) - aquarium, opera hall; new "Nextopia" area with a kinetic floor that makes electricity (opened 28.11.2025).
 - Iran Mall (Tehran) - often listed as largest mall by built area; library inside. (Political sensitivity: keep strictly to architecture.)
 - Mall of the Emirates (Dubai) - Ski Dubai.

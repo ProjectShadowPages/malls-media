@@ -1,5 +1,7 @@
 # Daily LITE run – Malls Worldwide (since Dec 2026, approved by Lars 02.12.2026)
 
+**Since 13.12.2026 this LITE run is triggered weekly via automation/RUN-lite-week.md (Sunday evening, Mon–Sun). The per-day rules below stay the same.**
+
 Instagram @malls_oftheworld was permanently disabled on 28.11.2026 (see LEARNINGS.md). Lars decided (29.11./02.12.):
 keep publishing only on channels outside Meta, SLOWLY: **at most 1 item per channel per day.**
 

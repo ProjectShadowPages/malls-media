@@ -41,3 +41,4 @@
 - 2026-12-08 11:41 CHAT: Meta Privacy Operations closed DPO case #1487275889969816 without answer ('unable to support your request further'). Prepared GDPR complaint to LDI NRW (automation/beschwerde-ldi-nrw.md).
 - 2026-12-08 12:00 CHAT: Lars sent GDPR complaint (Art. 77) to LDI NRW (poststelle@ldi.nrw.de) from lars.rotthaus@gmail.com.
 - 2026-12-08 16:57 CHAT: LDI NRW not competent for Meta; refers to HmbBfDI (coordinates DE complaints vs Meta) or Irish DPC. Text adapted for HmbBfDI online form 'Als Betroffene:r'.
+- 2026-12-08 17:45 HmbBfDI-Beschwerde (Art. 77 DSGVO) per Formular eingereicht, Nr. E-866-9090-624 (Anliegen: Auskunft bei deaktiviertem Konto; Anlagen als ZIP 3 MB). Bestätigungs-PDF liegt bei Lars (nicht im Repo, enthält Adresse/Telefon).

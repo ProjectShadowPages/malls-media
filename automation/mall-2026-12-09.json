@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-09",
+  "slug": "khanshatyr",
+  "name": "Khan Shatyr",
+  "city": "Astana",
+  "country": "Kazakhstan",
+  "flag": "kazakhstan",
+  "accent": [
+    255,
+    112,
+    88
+  ],
+  "icon": "roof",
+  "cover": [
+    "A BEACH",
+    "INSIDE A",
+    "*GIANT TENT"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Opened in July 2010",
+      [
+        "Designed by Foster + Partners",
+        "150 m tall, on a 200 x 195 m base",
+        "Over 100,000 m² under one roof",
+        "But why build a tent? →"
+      ]
+    ],
+    [
+      "THE WEATHER",
+      "Built for extreme weather",
+      [
+        "Astana can drop to -35°C in winter and reach +35°C in summer. Inside the tent, the main space is designed to stay between 15 and 30°C.",
+        "The secret is in the roof →"
+      ]
+    ],
+    [
+      "THE ROOF",
+      "A record-breaking tent",
+      [
+        "Guinness lists it as the world's tallest tensile structure: a net of steel cables hung from a mast, clad in see-through ETFE cushions.",
+        "And under it: a beach →"
+      ]
+    ],
+    [
+      "THE BEACH",
+      "Sand, palms and a water slide",
+      [
+        "The Sky Beach Club has a big swimming pool, a sandy beach and palm trees, all under the tent roof.",
+        "Still not enough fun? →"
+      ]
+    ],
+    [
+      "THE RIDES",
+      "A 500 m monorail indoors",
+      [
+        "There's also a drop tower, a flume ride, a boating river and minigolf, around a high-end shopping mall and food court."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Khan-Shatyr_shopping_mall.jpg",
+    "credit": "Photo: Dauren Nabijan / Wikimedia Commons, CC0"
+  },
+  "caption": "The Astana shopping mall with a sandy beach inside a 150 m tent 🇰🇿\n\nKhan Shatyr opened in 2010, designed by Foster + Partners. Outside, Astana swings from -35°C to +35°C. Inside, there's a beach club with palm trees, a monorail and a drop tower.\n\nWould you swim here in January? 👇\n\n#mallsoftheworld #astana #kazakhstan #khanshatyr #indoorbeach",
+  "address": "Khan Shatyr\n37 Turan Avenue, Astana, Kazakhstan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Khan_Shatyr_Entertainment_Center",
+    "https://fosterandpartners.com/projects/khan-shatyr-entertainment-center",
+    "https://www.guinnessworldrecords.com/world-records/tallest-tensile-structure",
+    "https://www.lonelyplanet.com/points-of-interest/khan-shatyr/1384847",
+    "https://www.enr.com/articles/82-kazakhstan-opens-150-m-tall-8216-tent-8217-it-claims-is-the-world-8217-s-tallest-tensile-structure",
+    "https://www.nationalgeographic.com/history/article/100831-worlds-biggest-tent-kazakhstan-world-pictures",
+    "https://atlasobscura.com/places/khan-shatyr",
+    "https://ticketon.kz/en/place/trc-khan-shatyr",
+    "https://commons.wikimedia.org/wiki/File:Khan-Shatyr_shopping_mall.jpg"
+  ]
+}

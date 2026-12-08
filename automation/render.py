@@ -104,6 +104,26 @@ def flag(kind, w=300, h=200):
         star(d, 5*u, 5*u, 3*u, gold)
         for sx, sy in ((10, 2), (12, 4), (12, 7), (10, 9)):
             star(d, sx*u, sy*u, u, gold, rot=math.degrees(math.atan2(5 - sy, 5 - sx)))
+    elif kind == "kazakhstan":  # sky blue; gold sun with 32 rays, soaring eagle below, ornament band at the hoist
+        d.rectangle([0, 0, w, h], fill=(0, 175, 202)); gold = (254, 197, 0)
+        cx, cy, r = w * 0.55, h * 0.40, h * 0.13
+        for k in range(32):
+            a = math.radians(k * 360 / 32)
+            d.polygon([(cx + r*1.12*math.cos(a - 0.07), cy + r*1.12*math.sin(a - 0.07)),
+                       (cx + r*1.75*math.cos(a), cy + r*1.75*math.sin(a)),
+                       (cx + r*1.12*math.cos(a + 0.07), cy + r*1.12*math.sin(a + 0.07))], fill=gold)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=gold)
+        ey, s = h * 0.74, h * 0.32  # eagle: two swept wings + body
+        wing = [(0, 0), (.25, -.18), (.6, -.30), (1.0, -.28), (.75, -.12), (.95, -.08), (.6, .02), (.3, .08), (.08, .12)]
+        for sgn in (-1, 1):
+            d.polygon([(cx + sgn*x*s, ey + y*s) for x, y in wing], fill=gold)
+        d.ellipse([cx - s*0.09, ey - s*0.12, cx + s*0.09, ey + s*0.22], fill=gold)
+        bx, bw = w * 0.035, w * 0.075  # national ornament: stacked curled motifs
+        for i in range(6):
+            y0 = h * (0.04 + i * 0.16); y1 = y0 + h * 0.13
+            d.line([bx + bw/2, y0, bx + bw/2, y1], fill=gold, width=max(2, int(w*0.012)))
+            d.arc([bx, y0, bx + bw/2 + 2, y0 + (y1-y0)/2], 90, 360, fill=gold, width=max(2, int(w*0.01)))
+            d.arc([bx + bw/2 - 2, y0 + (y1-y0)/2, bx + bw, y1], 270, 180, fill=gold, width=max(2, int(w*0.01)))
     elif kind == "poland":
         d.rectangle([0, h/2, w, h], fill=(220, 20, 60))
     elif kind == "usa":  # 13 stripes, blue canton (7 stripes high, 2/5 wide) with 50 stars (rows of 6 and 5)

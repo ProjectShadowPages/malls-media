@@ -300,6 +300,11 @@
       "name": "Terminal 21",
       "city": "Bangkok",
       "country": "Thailand"
+    },
+    {
+      "name": "Khan Shatyr",
+      "city": "Astana",
+      "country": "Kazakhstan"
     }
   ]
 }

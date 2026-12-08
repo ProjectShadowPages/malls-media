@@ -1,8 +1,8 @@
 # Datenschutz-Beschwerde (Art. 77 DSGVO) – jetzt an den HmbBfDI (LDI NRW hat am 08.12. auf Hamburg verwiesen)
 
-An: Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)
-Kavalleriestraße 2-4, 40213 Düsseldorf – E-Mail: poststelle@ldi.nrw.de
-(Die LDI leitet an die für Meta zuständige irische Datenschutzbehörde DPC weiter.)
+An: Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit (HmbBfDI)
+Online-Formular: datenschutz-hamburg.de/service-information/beschwerde-einreichen -> „Als Betroffene:r“
+(Der HmbBfDI koordiniert die Beschwerden aus Deutschland gegen Meta; entschieden wird von der irischen DPC.)
 
 ---
 

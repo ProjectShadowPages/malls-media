@@ -1,4 +1,4 @@
-# Datenschutz-Beschwerde (Art. 77 DSGVO) an die LDI NRW
+# Datenschutz-Beschwerde (Art. 77 DSGVO) – jetzt an den HmbBfDI (LDI NRW hat am 08.12. auf Hamburg verwiesen)
 
 An: Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)
 Kavalleriestraße 2-4, 40213 Düsseldorf – E-Mail: poststelle@ldi.nrw.de
@@ -10,7 +10,9 @@ Betreff: Beschwerde nach Art. 77 DSGVO gegen Meta Platforms Ireland Ltd. – unb
 
 Sehr geehrte Damen und Herren,
 
-ich beschwere mich über Meta Platforms Ireland Ltd. (Instagram), weil mein Auskunftsersuchen nach der DSGVO ohne inhaltliche Antwort geschlossen wurde.
+auf Hinweis der LDI NRW (Antwort vom 08.12.2026) richte ich meine Beschwerde an Sie, da Sie die Beschwerden aus Deutschland gegen Meta koordinieren.
+
+Ich beschwere mich über Meta Platforms Ireland Ltd. (Instagram), weil mein Auskunftsersuchen nach der DSGVO ohne inhaltliche Antwort geschlossen wurde.
 
 Sachverhalt:
 - Am 28.11.2026 wurde mein Instagram-Konto @malls_oftheworld (verknüpfte E-Mail: lars.rotthaus+malls@gmail.com) nach einer Identitätsprüfung, die ich erfolgreich durchgeführt habe, innerhalb von etwa 30 Minuten dauerhaft deaktiviert – ohne konkrete Begründung.
@@ -27,7 +29,7 @@ Aus meiner Sicht verstößt Meta damit gegen:
 - Art. 22 Abs. 3 DSGVO: keine Stellungnahme zu meinem Antrag auf menschliches Eingreifen.
 - Art. 18 DSGVO: keine Bestätigung, dass meine Daten während der laufenden Verfahren nicht gelöscht werden.
 
-Ich bitte Sie, die Beschwerde zu prüfen bzw. an die zuständige federführende Aufsichtsbehörde (Irish Data Protection Commission) weiterzuleiten und darauf hinzuwirken, dass Meta mein Auskunftsersuchen vollständig beantwortet und meine Daten bis zum Abschluss der Verfahren nicht löscht.
+Ich bitte Sie, die Beschwerde an die federführende Aufsichtsbehörde (Irish Data Protection Commission) weiterzuleiten und darauf hinzuwirken, dass Meta mein Auskunftsersuchen vollständig beantwortet und meine Daten bis zum Abschluss der Verfahren nicht löscht.
 
 Anlagen: mein Auskunftsersuchen vom 29.11.2026, der Nachtrag (Art. 18), die Antwort von Meta vom 08.12.2026, Screenshots der Bot-Prüfung und der Deaktivierungs-E-Mail.
 

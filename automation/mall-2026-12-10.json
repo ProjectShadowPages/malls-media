@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-10",
+  "slug": "abasto",
+  "name": "Abasto Shopping",
+  "city": "Buenos Aires",
+  "country": "Argentina",
+  "flag": "argentina",
+  "accent": [90, 180, 245],
+  "icon": "dome",
+  "cover": ["THIS MALL", "WAS BUILT TO", "*SELL VEGGIES"],
+  "slides": [
+    ["QUICK FACTS", "A mall since 1998", [
+      "Built 1931-1934 as a produce market",
+      "Same designers as La Bombonera, the Boca Juniors stadium",
+      "Direct access from the subway",
+      "Its escalators made history →"]],
+    ["THE MARKET", "A palace for vegetables", [
+      "The 1934 market covered 44,000 m². Its escalators were the first made entirely in Argentina, and its facade won a city prize in 1937.",
+      "Then it all went quiet →"]],
+    ["THE SILENCE", "Closed for 14 years", [
+      "In October 1984 the market moved out of the city and the building was left empty. In 1985 it was declared city heritage, which saved it from demolition.",
+      "Today, people come to eat →"]],
+    ["THE FOOD COURT", "A kosher McDonald's", [
+      "It's reported to be the only one outside Israel. No cheese, no milkshakes, and it closes for Shabbat.",
+      "Next: a ride under the roof →"]],
+    ["THE WHEEL", "A Ferris wheel indoors", [
+      "It belongs to Neverland, the indoor amusement park that opened with the mall in 1998. The cabins look like hot-air balloons. Check if it's running before you go."]]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Abasto_de_Buenos_Aires.jpg",
+    "credit": "Photo: Nsimean / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "caption": "This Buenos Aires shopping mall was built to sell vegetables 🇦🇷\n\nThe building opened in 1934 as the city's big produce market. It closed in 1984, stood empty for years and came back as a mall in 1998. The Art Deco arches are still there.\n\nWhich old building in your city would make a great mall? 👇\n\n#mallsoftheworld #buenosaires #argentina #abasto #artdeco",
+  "address": "Abasto Shopping\nAv. Corrientes 3247, C1193 Buenos Aires, Argentina",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Abasto_de_Buenos_Aires",
+    "https://es.wikipedia.org/wiki/Abasto_Shopping",
+    "https://www.lanacion.com.ar/sociedad/el-abasto-revive-en-un-gran-shopping-nid117122/",
+    "https://publicacionescientificas.fadu.uba.ar/index.php/anales/article/download/43/46",
+    "https://turismo.buenosaires.gob.ar/en/atractivo/abasto-shopping-center",
+    "https://wander-argentina.com/abasto-shopping-mall/",
+    "https://www.tastingtable.com/2121261/kosher-mcdonalds-location-argentina-passover",
+    "https://danfellner.com/2019/12/26/buenos-aires-kosher-mcdonalds/",
+    "https://infonegocios.info/default/neverland-de-abasto-shopping-ya-tiene-180-juegos-y-una-novedosa-sport-zone-para-toda-la-familia",
+    "https://commons.wikimedia.org/wiki/File:Abasto_de_Buenos_Aires.jpg"
+  ]
+}

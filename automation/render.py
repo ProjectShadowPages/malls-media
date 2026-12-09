@@ -124,6 +124,20 @@ def flag(kind, w=300, h=200):
             d.line([bx + bw/2, y0, bx + bw/2, y1], fill=gold, width=max(2, int(w*0.012)))
             d.arc([bx, y0, bx + bw/2 + 2, y0 + (y1-y0)/2], 90, 360, fill=gold, width=max(2, int(w*0.01)))
             d.arc([bx + bw/2 - 2, y0 + (y1-y0)/2, bx + bw, y1], 270, 180, fill=gold, width=max(2, int(w*0.01)))
+    elif kind == "argentina":  # light blue / white / light blue; gold Sun of May (32 rays, with face) in the centre
+        lb, gold, brown = (116, 172, 223), (246, 180, 14), (133, 52, 10)
+        d.rectangle([0, 0, w, h/3], fill=lb); d.rectangle([0, 2*h/3, w, h], fill=lb)
+        S = 8; q = (int(h / 3) - 2) * S; sun = Image.new("RGB", (q, q), WHITE); e = ImageDraw.Draw(sun)
+        c, r = q / 2, q * 0.20
+        for k in range(32):  # long and slightly shorter rays alternate (straight / wavy on the real flag)
+            a = math.radians(k * 11.25); ln = q * (0.47 if k % 2 == 0 else 0.42)
+            e.polygon([(c + r*math.cos(a - 0.13), c + r*math.sin(a - 0.13)), (c + ln*math.cos(a), c + ln*math.sin(a)),
+                       (c + r*math.cos(a + 0.13), c + r*math.sin(a + 0.13))], fill=gold)
+        e.ellipse([c - r, c - r, c + r, c + r], fill=gold, outline=brown, width=max(1, int(q*0.012)))
+        for sg in (-1, 1): e.ellipse([c + sg*r*0.38 - r*0.12, c - r*0.28, c + sg*r*0.38 + r*0.12, c - r*0.08], fill=brown)
+        e.line([c, c - r*0.15, c, c + r*0.2], fill=brown, width=max(1, int(q*0.012)))
+        e.line([c - r*0.28, c + r*0.45, c + r*0.28, c + r*0.45], fill=brown, width=max(1, int(q*0.018)))
+        sun = sun.resize((q // S, q // S), Image.LANCZOS); im.paste(sun, ((w - sun.width) // 2, (h - sun.height) // 2))
     elif kind == "poland":
         d.rectangle([0, h/2, w, h], fill=(220, 20, 60))
     elif kind == "usa":  # 13 stripes, blue canton (7 stripes high, 2/5 wide) with 50 stars (rows of 6 and 5)

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "slug": "myzeil",
+  "name": "MyZeil",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "flag": {"h": [[0, 0, 0], [221, 0, 0], [255, 206, 0]]},
+  "accent": [170, 215, 70],
+  "icon": "circle",
+  "cover": ["THIS MALL", "HAS A HOLE", "*IN ITS FACE"],
+  "slides": [
+    ["QUICK FACTS", "Opened in February 2009", [
+      "Architect: Massimiliano Fuksas",
+      "77,000 m² in central Frankfurt",
+      "Almost 100 shops when it opened",
+      "So what's with the hole? →"]],
+    ["THE HOLE", "You can see the sky through it", [
+      "The glass facade curves inward and turns into a funnel. Look in from the street and you see open sky at the back.",
+      "Every piece had its own place →"]],
+    ["THE GLASS", "About 3,500 glass triangles", [
+      "Each pane was cut for one exact spot, so none could be swapped. More than 10,000 steel beams went into the structure.",
+      "And there's a second funnel →"]],
+    ["THE SECOND FUNNEL", "Another one drops inside", [
+      "It runs from the roof down four storeys to the entrance level. It brings in daylight, and it's part of the structure that carries the load.",
+      "Next: a two-minute ride →"]],
+    ["THE ESCALATOR", "Ground floor to level 4, nonstop", [
+      "The Expressway is 42 m long and takes about 120 seconds. The mall calls it the longest unsupported indoor escalator in Europe."]]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Frankfurt_am_Main%2C_MyZeil_--_2015_--_6767.jpg",
+    "credit": "Photo: Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "The Frankfurt shopping mall with a hole you can see the sky through 🇩🇪\n\nMyZeil opened in 2009. Architect Massimiliano Fuksas pulled the glass front inward like a funnel. Inside, one long escalator carries you from the ground floor to level 4 in about two minutes.\n\nWould you stop and stare, or walk right in? 👇\n\n#mallsoftheworld #frankfurt #germany #myzeil #glassarchitecture",
+  "address": "MyZeil\nZeil 106, 60313 Frankfurt am Main, Germany",
+  "sources": [
+    "https://www.myzeil.de/en/center/about-us/",
+    "https://en.wikipedia.org/wiki/MyZeil",
+    "https://www.hessenschau.de/archiv/2009/sturm-auf-shoppingtempel,archiv-2009-my-zeil-eroffnung-100.html",
+    "https://www.detail.de/de_en/myzeil-shopping-centre-in-frankfurt-on-the-main-14425",
+    "https://glastroesch.com/en/about-us/media-center/news/post/myzeil-shopping-center",
+    "https://archello.com/project/myzeil-in-frankfurt",
+    "https://fuksas.com/myzeil-shopping-mall/",
+    "https://www.dewiki.de/Lexikon/MyZeil",
+    "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_MyZeil_--_2015_--_6767.jpg"
+  ]
+}

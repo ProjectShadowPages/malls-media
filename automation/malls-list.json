@@ -310,6 +310,11 @@
    "name": "Abasto Shopping",
    "city": "Buenos Aires",
    "country": "Argentina"
+  },
+  {
+   "name": "MyZeil",
+   "city": "Frankfurt",
+   "country": "Germany"
   }
  ]
 }

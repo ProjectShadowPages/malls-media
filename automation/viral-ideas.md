@@ -15,7 +15,6 @@ Facts here are leads only: always verify on the web before posting.
 
 ## Mall leads (not yet in malls-list.json)
 - New World Mall (Bangkok, Thailand) – abandoned mall whose flooded basement filled with fish (check current status).
-- King of Prussia Mall (Pennsylvania, USA) – so big that regulars say they still haven't seen everything.
 
 ## Niche research 25.11.2026 (public web only, no scraping)
 Who is big in our niche and what they do:

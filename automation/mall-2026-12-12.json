@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-12",
+  "slug": "kingofprussia",
+  "name": "King of Prussia Mall",
+  "city": "King of Prussia",
+  "country": "USA",
+  "flag": "usa",
+  "accent": [
+    240,
+    100,
+    90
+  ],
+  "icon": "cart",
+  "cover": [
+    "THIS MALL WAS",
+    "*TWO MALLS",
+    "UNTIL 2016"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Pennsylvania's largest mall",
+      [
+        "About 450 shops and restaurants",
+        "Just northwest of Philadelphia",
+        "Over 20 million visitors a year",
+        "But it used to be two malls →"
+      ]
+    ],
+    [
+      "TWO MALLS",
+      "A second mall opened in 1981",
+      [
+        "The Plaza began as an open-air mall in the early 1960s. Then The Court opened directly across the street.",
+        "So how do you join them? →"
+      ]
+    ],
+    [
+      "ONE ROOF",
+      "Joined in August 2016",
+      [
+        "A new 155,000 sq ft connector with 50 new storefronts finally put both malls under one roof. Over 1,900 workers built it.",
+        "Now Netflix lives here too →"
+      ]
+    ],
+    [
+      "NETFLIX HOUSE",
+      "The first-ever Netflix House",
+      [
+        "It opened here in November 2025, in a former Lord & Taylor store. Fans enter Wednesday and One Piece worlds, play mini golf and eat themed food.",
+        "So where does the name come from? →"
+      ]
+    ],
+    [
+      "THE NAME",
+      "Its town is named after a 1769 inn",
+      [
+        "King of Prussia is the town. The inn was named after Frederick the Great. In 2000 it was moved about half a mile for a road project."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/King_of_Prussia_Mall_second_floor_near_Bloomingdale%27s_at_Christmas.jpg",
+    "credit": "Photo: Dough4872 / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "caption": "The Pennsylvania shopping mall that was two malls until 2016 🇺🇸\n\nKing of Prussia Mall near Philadelphia started as an open-air plaza in the 1960s. In 1981 a second mall opened across the street. It took a new connector to put them under one roof. Now it even has the first Netflix House.\n\nWhich part would you head to first? 👇\n\n#mallsoftheworld #kingofprussia #philadelphia #pennsylvania #christmasshopping",
+  "address": "King of Prussia Mall\n160 North Gulph Road, King of Prussia, PA 19406, USA",
+  "sources": [
+    "https://en.wikipedia.org/wiki/King_of_Prussia_(shopping_mall)",
+    "https://investors.simon.com/news-releases/news-release-details/king-prussia-opens-155000-square-foot-expansion",
+    "https://visitkop.com/53-years-king-prussia-finally-one-mall/",
+    "https://www.netflix.com/tudum/articles/netflix-house-philadelphia-grand-opening-recap",
+    "https://en.wikipedia.org/wiki/King_of_Prussia,_Pennsylvania",
+    "https://en.wikipedia.org/wiki/King_of_Prussia_Inn",
+    "https://commons.wikimedia.org/wiki/File:King_of_Prussia_Mall_second_floor_near_Bloomingdale%27s_at_Christmas.jpg"
+  ]
+}

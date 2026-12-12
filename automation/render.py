@@ -138,6 +138,21 @@ def flag(kind, w=300, h=200):
         e.line([c, c - r*0.15, c, c + r*0.2], fill=brown, width=max(1, int(q*0.012)))
         e.line([c - r*0.28, c + r*0.45, c + r*0.28, c + r*0.45], fill=brown, width=max(1, int(q*0.018)))
         sun = sun.resize((q // S, q // S), Image.LANCZOS); im.paste(sun, ((w - sun.width) // 2, (h - sun.height) // 2))
+    elif kind == "malaysia":  # 14 red/white stripes, blue canton (8 stripes high, half wide), yellow crescent + 14-point star
+        red, blue, yel = (204, 0, 1), (1, 0, 102), (255, 204, 0)
+        for i in range(0, 14, 2): d.rectangle([0, i*h/14, w, (i+1)*h/14], fill=red)
+        cw, ch = w * 0.5, h * 8 / 14; d.rectangle([0, 0, cw, ch], fill=blue)
+        S = 8; q = int(ch) * S; cn = Image.new("RGB", (int(cw) * S, q), blue); e = ImageDraw.Draw(cn)
+        cy = q / 2; r = q * 0.40; cx = q * 0.62
+        e.ellipse([cx - r, cy - r, cx + r, cy + r], fill=yel)
+        r2 = r * 0.86; cx2 = cx + r * 0.24
+        e.ellipse([cx2 - r2, cy - r2, cx2 + r2, cy + r2], fill=blue)
+        sx, sr = cx + r * 0.95, q * 0.30; pts = []
+        for k in range(28):
+            rr = sr if k % 2 == 0 else sr * 0.45; a = math.radians(-90 + k * 360 / 28)
+            pts.append((sx + rr * math.cos(a), cy + rr * math.sin(a)))
+        e.polygon(pts, fill=yel)
+        cn = cn.resize((int(cw), int(ch)), Image.LANCZOS); im.paste(cn, (0, 0))
     elif kind == "poland":
         d.rectangle([0, h/2, w, h], fill=(220, 20, 60))
     elif kind == "usa":  # 13 stripes, blue canton (7 stripes high, 2/5 wide) with 50 stars (rows of 6 and 5)

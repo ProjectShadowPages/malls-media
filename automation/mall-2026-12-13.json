@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-13",
+  "slug": "sunwaypyramid",
+  "name": "Sunway Pyramid",
+  "city": "Subang Jaya",
+  "country": "Malaysia",
+  "flag": "malaysia",
+  "accent": [
+    90,
+    180,
+    240
+  ],
+  "icon": "roof",
+  "cover": [
+    "THIS MALL",
+    "IS GUARDED BY",
+    "*A GIANT LION"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A pyramid near Kuala Lumpur",
+      [
+        "Opened in July 1997",
+        "Malaysia's first themed mall",
+        "About 4.3 million sq ft in total",
+        "But who dreamed up the lion? →"
+      ]
+    ],
+    [
+      "THE LION",
+      "Many tried. One sketch won.",
+      [
+        "None of the proposals won over Sunway's chairman. Then designer Nelson Yong sketched the lion head and the pyramid.",
+        "And under it all? Ice →"
+      ]
+    ],
+    [
+      "THE ICE",
+      "Malaysia's first mall ice rink",
+      [
+        "It opened in 1997. The 39 m x 22.5 m rink sits one level below ground and can be watched from five floors above.",
+        "One skater went all the way →"
+      ]
+    ],
+    [
+      "THE OLYMPIAN",
+      "An Olympian trained on this ice",
+      [
+        "Figure skater Julian Yee often trained here after the mall closed. In 2018 he and skier Jeffrey Webb became Malaysia's first Winter Olympians.",
+        "And the land has a past →"
+      ]
+    ],
+    [
+      "THE LAND",
+      "Built on old tin mining land",
+      [
+        "Bandar Sunway began as a tin ore producer, with a derelict mining pool. Today the mall is linked to the Sunway Lagoon theme park next door."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sunway_Pyramid_Lion_Head_Entrance.jpg",
+    "credit": "Photo: *angys* / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "The shopping mall near Kuala Lumpur with a giant lion at the door 🇲🇾\n\nSunway Pyramid opened in 1997 as Malaysia's first themed mall. Behind the lion sits a pyramid, and one level below ground is Malaysia's first mall ice rink. A Winter Olympian trained on it.\n\nWould you go skating in a pyramid? 👇\n\n#mallsoftheworld #sunwaypyramid #malaysia #kualalumpur #iceskating",
+  "address": "Sunway Pyramid\n3 Jalan PJS 11/15, Bandar Sunway, 47500 Subang Jaya, Selangor, Malaysia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sunway_Pyramid",
+    "https://www.sunwaypyramid.com/about-us",
+    "https://theedgemalaysia.com/article/unconventional-blueprint-success",
+    "https://stories.sunway.com.my/from-blueprints-to-malaysias-favourite-landmarks/",
+    "https://www.sunwaypyramid.com/ice-skating-scene-in-malaysia",
+    "https://www.sunwaypyramid.com/directory/sunway-pyramid-ice",
+    "https://www.malaymail.com/amp/news/malaysia/2018/02/07/malaysias-ice-skater-who-trained-for-the-winter-olympics-in-a-shopping-mall/1572283",
+    "https://www.thestar.com.my/lifestyle/living/2015/01/12/onwards-and-upwards",
+    "https://commons.wikimedia.org/wiki/File:Sunway_Pyramid_Lion_Head_Entrance.jpg"
+  ]
+}

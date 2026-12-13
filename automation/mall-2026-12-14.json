@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "slug": "madridxanadu",
+  "name": "Madrid Xanadú",
+  "city": "Arroyomolinos",
+  "country": "Spain",
+  "flag": "spain",
+  "accent": [
+    165,
+    115,
+    240
+  ],
+  "icon": "box",
+  "cover": [
+    "34°C OUTSIDE.",
+    "IN THIS MALL:",
+    "*SKIING"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A winter resort near Madrid",
+      [
+        "Opened on 16 May 2003",
+        "Over 220 shops and eateries",
+        "Opening day: an 11 km traffic jam",
+        "But the big draw is the cold →"
+      ]
+    ],
+    [
+      "THE SLOPE",
+      "Spain's only indoor ski slope",
+      [
+        "The main run is 250 m long and 55 m wide, with a chairlift. Beginners get their own 100 m slope.",
+        "So how cold is it in there? →"
+      ]
+    ],
+    [
+      "THE COLD",
+      "-3°C inside, 34°C outside",
+      [
+        "That's what AFP reporters found on an August day in 2024. The slope is open 365 days a year.",
+        "And who comes to ski? →"
+      ]
+    ],
+    [
+      "THE SKIERS",
+      "200,000 people a year",
+      [
+        "That's the yearly count its director gave AFP. On a good day about 1,800 come. Two hours of skiing costs about 40 euros.",
+        "And the odd name? A film →"
+      ]
+    ],
+    [
+      "THE NAME",
+      "Named after a 1980 film",
+      [
+        "The mall takes its name from the film Xanadu. Its US sister, Meadowlands Xanadu in New Jersey, later became American Dream."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Madrid_Snowzone.jpg",
+    "credit": "Photo: Snowticias.com / Wikimedia Commons, CC BY 2.0"
+  },
+  "caption": "The shopping mall near Madrid where you can ski when it's 34°C outside 🇪🇸\n\nMadrid Xanadú in Arroyomolinos has Spain's only indoor ski slope: a 250 m run with a chairlift, open 365 days a year. On an August day in 2024, AFP found -3°C on the snow.\n\nWould you swap a Spanish summer afternoon for a ski run? 👇\n\n#mallsoftheworld #madridxanadu #madrid #spain #indoorskiing",
+  "address": "Madrid Xanadú\nCalle Puerto de Navacerrada s/n, 28939 Arroyomolinos, Madrid, Spain",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Madrid_Xanad%C3%BA",
+    "https://www.esmadrid.com/en/node/69421",
+    "https://www.esmadrid.com/en/node/70301",
+    "https://www.spain.info/en/skiing/indoor-madrid-snowzone-ski-resort",
+    "https://www.ibtimes.com/skiing-madrid-shopping-centre-when-its-34c-outside-3740398",
+    "https://www.consumer.es/?p=170449",
+    "https://iberian.property/news/retail/rivoli-buys-nuveens-stake-in-madrids-xanadu-shopping-centre-for-eur250m/",
+    "https://commons.wikimedia.org/wiki/File:Madrid_Snowzone.jpg"
+  ]
+}

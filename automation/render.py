@@ -155,6 +155,9 @@ def flag(kind, w=300, h=200):
         cn = cn.resize((int(cw), int(ch)), Image.LANCZOS); im.paste(cn, (0, 0))
     elif kind == "poland":
         d.rectangle([0, h/2, w, h], fill=(220, 20, 60))
+    elif kind == "spain":  # red / yellow (double width) / red with the coat of arms: Commons file flags/Flag_of_Spain.png (public domain)
+        src = Image.open(os.path.join(BASE, "flags", "Flag_of_Spain.png")).convert("RGB")
+        im.paste(src.resize((w, h), Image.LANCZOS), (0, 0))
     elif kind == "usa":  # 13 stripes, blue canton (7 stripes high, 2/5 wide) with 50 stars (rows of 6 and 5)
         red, blue = (178, 34, 52), (60, 59, 110)
         for i in range(0, 13, 2): d.rectangle([0, i*h/13, w, (i+1)*h/13], fill=red)

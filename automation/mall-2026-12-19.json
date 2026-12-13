@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-19",
+  "slug": "phsar-thmei",
+  "name": "Central Market (Phsar Thmei)",
+  "city": "Phnom Penh",
+  "country": "Cambodia",
+  "flag": "cambodia",
+  "accent": [
+    235,
+    120,
+    90
+  ],
+  "icon": "dome",
+  "cover": [
+    "THIS 'NEW'",
+    "MARKET IS",
+    "*89 YEARS OLD"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A bright yellow Art Deco icon",
+      [
+        "Phsar Thmei means 'New Market'",
+        "Built under French colonial rule",
+        "Four long wings meet in the middle",
+        "Where they meet: a giant dome →"
+      ]
+    ],
+    [
+      "THE DOME",
+      "45 metres across, 26 metres high",
+      [
+        "The central hall sits under one huge dome. The building was designed to let air flow through and keep the hall cool.",
+        "Below it: once a swamp →"
+      ]
+    ],
+    [
+      "THE SITE",
+      "It was built on a drained swamp",
+      [
+        "The land was a marsh that collected monsoon runoff. It was drained, and work began in 1935.",
+        "A few years later, war came →"
+      ]
+    ],
+    [
+      "FRANCO-THAI WAR",
+      "Thai planes bombed this market",
+      [
+        "Bombing in 1940-41 seriously damaged the building and it had to close for a while. Repairs were only finished after World War II.",
+        "Then came darker years →"
+      ]
+    ],
+    [
+      "REBORN",
+      "Closed, reopened, restored",
+      [
+        "After the Khmer Rouge years, it reopened in 1979. A French-funded renovation ended in 2011. Today it sells gold, souvenirs and flowers."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Phnom_Penh_Central_Market_2.jpg",
+    "credit": "Photo: Christophe95 / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "Phnom Penh's 'New Market' is 89 years old 🇰🇭\n\nThe yellow Art Deco Central Market stands on a drained swamp. Its dome is 45 m wide, Thai planes bombed it during the Franco-Thai war, and it still sells gold, souvenirs and flowers today.\n\nWould you go shopping under this dome? 👇\n\n#mallsoftheworld #phnompenh #cambodia #artdeco #centralmarket",
+  "address": "Central Market (Phsar Thmei)\nStreet 128, Daun Penh, Phnom Penh, Cambodia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Central_Market_(Phnom_Penh)",
+    "https://www.cambodgemag.com/en/post/phsar-thmey-phnom-penh-s-golden-memory",
+    "https://atlasobscura.com/places/phsar-thmei-central-market",
+    "https://iol.co.za/travel/2011-05-27-iconic-market-gets-makeover/",
+    "https://www.afd.fr/fr/projets/rehabilitation-du-marche-central-de-phnom-penh",
+    "https://www.lonelyplanet.com/pois/1382615",
+    "https://m.phnompenhpost.com/national/psar-thmei-still-new-market-after-63-years",
+    "https://www.ribaj.com/intelligence/five-art-deco-buildings-unexpected-locations/",
+    "https://commons.wikimedia.org/wiki/File:Phnom_Penh_Central_Market_2.jpg"
+  ]
+}

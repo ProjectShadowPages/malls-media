@@ -173,6 +173,9 @@ def flag(kind, w=300, h=200):
     elif kind == "spain":  # red / yellow (double width) / red with the coat of arms: Commons file flags/Flag_of_Spain.png (public domain)
         src = Image.open(os.path.join(BASE, "flags", "Flag_of_Spain.png")).convert("RGB")
         im.paste(src.resize((w, h), Image.LANCZOS), (0, 0))
+    elif kind == "cambodia":  # blue / red (double height) / blue with white Angkor Wat: Commons file flags/Flag_of_Cambodia.png (public domain)
+        src = Image.open(os.path.join(BASE, "flags", "Flag_of_Cambodia.png")).convert("RGB")
+        im.paste(src.resize((w, h), Image.LANCZOS), (0, 0))
     elif kind == "uae":  # green / white / black horizontal stripes, red vertical band at the hoist (1/4 of the width)
         for i, c in enumerate([(0, 115, 47), WHITE, (0, 0, 0)]): d.rectangle([0, i*h/3, w, (i+1)*h/3], fill=c)
         d.rectangle([0, 0, w/4, h], fill=(255, 0, 0))
@@ -324,7 +327,7 @@ def cover_classic(m, n, photo, lines, credit):
         d.text((66, y), l, font=f, fill=YEL if raw.startswith("*") else WHITE); y += lh
     d.text((70, y + 16), sub, font=sf, fill=(230, 230, 230))
     if credit:
-        d.text((70, H - 118), credit, font=font("Medium", 22), fill=(170, 170, 170))
+        d.text((70, H - 118), credit, font=font("Medium", 22), fill=(170, 170, 170), stroke_width=2, stroke_fill=(0, 0, 0))  # outline: credit readable on bright photos (14.12.)
     d.text((70, H - 76), "@malls_oftheworld", font=font("Medium", 28), fill=(200, 200, 200))
     s = font("ExtraBold", 34); t = "SWIPE  \u2192"
     d.text((W - 70 - d.textlength(t, font=s), H - 80), t, font=s, fill=WHITE)
@@ -495,11 +498,11 @@ def cover_top(m, n, photo, lines, credit):
         while cs > 17 and d.textlength(credit, font=font("Medium", cs)) > W - 470 - 30: cs -= 1
         cf = font("Medium", cs)
         if d.textlength(credit, font=cf) <= W - 470 - 30:
-            d.text((470, H - 150), credit, font=cf, fill=(190, 190, 190))
+            d.text((470, H - 150), credit, font=cf, fill=(190, 190, 190), stroke_width=2, stroke_fill=(0, 0, 0))  # outline: credit readable on bright photos (14.12.)
         else:
             a, _, b = credit.partition(" / ")
-            d.text((470, H - 162), a + " /", font=cf, fill=(190, 190, 190))
-            d.text((470, H - 136), b, font=cf, fill=(190, 190, 190))
+            d.text((470, H - 162), a + " /", font=cf, fill=(190, 190, 190), stroke_width=2, stroke_fill=(0, 0, 0))  # outline: credit readable on bright photos (14.12.)
+            d.text((470, H - 136), b, font=cf, fill=(190, 190, 190), stroke_width=2, stroke_fill=(0, 0, 0))  # outline: credit readable on bright photos (14.12.)
     s = font("ExtraBold", 34); t = "SWIPE  \u2192"
     d.text((W - 70 - d.textlength(t, font=s), H - 90), t, font=s, fill=WHITE)
     return im

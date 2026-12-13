@@ -355,6 +355,11 @@
       "name": "Central Market (Phsar Thmei)",
       "city": "Phnom Penh",
       "country": "Cambodia"
+    },
+    {
+      "name": "Royal Arcade",
+      "city": "Melbourne",
+      "country": "Australia"
     }
   ]
 }

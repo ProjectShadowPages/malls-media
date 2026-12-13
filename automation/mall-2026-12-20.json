@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-20",
+  "slug": "royal-arcade",
+  "name": "Royal Arcade",
+  "city": "Melbourne",
+  "country": "Australia",
+  "flag": "australia",
+  "accent": [
+    230,
+    90,
+    150
+  ],
+  "icon": "roof",
+  "cover": [
+    "EVERY HOUR,",
+    "*TWO GIANTS",
+    "RING THE BELLS"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Australia's oldest surviving arcade",
+      [
+        "Links Bourke St to Little Collins St",
+        "Designed by architect Charles Webb",
+        "Glass roof, black and white floor",
+        "At the south end: two giants →"
+      ]
+    ],
+    [
+      "THE GIANTS",
+      "Gog and Magog, two carved giants",
+      [
+        "Modelled on the giants of London's Guildhall, they flank a large clock. Their arms strike the bells every hour.",
+        "But whose name is on the clock? →"
+      ]
+    ],
+    [
+      "THE CLOCKMAKER",
+      "Thomas Gaunt had a shop here",
+      [
+        "Gaunt's firm of clockmakers and jewellers traded in the arcade from 1871 into the 1970s. The clock with his name went up in 1892.",
+        "Another tenant was a surprise →"
+      ]
+    ],
+    [
+      "THE BATHS",
+      "It had Turkish baths for 57 years",
+      [
+        "The Royal Turkish Baths operated inside the arcade until 1927.",
+        "And arcades this old are rare →"
+      ]
+    ],
+    [
+      "RARE SURVIVOR",
+      "One of about 18 in the world",
+      [
+        "That is how many arcades built before 1870 still survive, says Victoria's heritage register."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gog%26Magog-2%2C-Royal-Arcade%2C-Melb%2C-11.08.2008.jpg",
+    "credit": "Photo: jjron / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "caption": "Every hour, two giants strike the bells in Melbourne's Royal Arcade 🇦🇺\n\nGog and Magog have stood by Gaunt's clock since 1892. The arcade itself was started in 1869 and is the oldest surviving arcade in Australia.\n\nWould you wait for the hour to see them strike? 👇\n\n#mallsoftheworld #melbourne #australia #royalarcade #victorianarchitecture",
+  "address": "Royal Arcade\n335 Bourke St, Melbourne VIC 3000, Australia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Royal_Arcade,_Melbourne",
+    "https://vhd.heritagecouncil.vic.gov.au/places/1569",
+    "https://vhd.heritagecouncil.vic.gov.au/places/64379",
+    "https://whatson.melbourne.vic.gov.au/things-to-do/royal-arcade",
+    "https://www.emelbourne.net.au/biogs/EM01269b.htm",
+    "https://atlasobscura.com/places/gog-and-magog",
+    "https://commons.wikimedia.org/wiki/File:Gog%26Magog-2,-Royal-Arcade,-Melb,-11.08.2008.jpg"
+  ]
+}

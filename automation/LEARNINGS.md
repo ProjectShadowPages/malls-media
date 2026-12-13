@@ -66,3 +66,7 @@ Read this together with RUN.md / RUN-news.md. German master copy: concept doc "S
 - Control file: automation/ig-mode.md (PAUSED / SLOW / NORMAL).
 - New account ramp-up (every SP): first 2-3 weeks max 1 post + 1 reel per day per Instagram account, no news stories,
   no extra reels, no manual bulk actions; increase slowly only without warnings. Facebook page judged separately.
+
+## Bluesky video uploads (13.12.2026)
+- Bluesky rejects video uploads with "401 - Confirm your email address to upload videos" until the account's e-mail is confirmed
+  (image posts work without it). Template for every new SP: confirm the Bluesky e-mail on day 1.

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-17",
+  "slug": "nambaparks",
+  "name": "Namba Parks",
+  "city": "Osaka",
+  "country": "Japan",
+  "flag": "japan",
+  "accent": [
+    140,
+    200,
+    80
+  ],
+  "icon": "roof",
+  "cover": [
+    "THIS MALL HAS",
+    "A PARK ON",
+    "*ITS ROOF"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Shops below, a garden above",
+      [
+        "In Namba, central Osaka",
+        "Opened in October 2003",
+        "Designed by The Jerde Partnership",
+        "But what stood here before? →"
+      ]
+    ],
+    [
+      "1950",
+      "It was a baseball stadium",
+      [
+        "Osaka Stadium opened on this site with room for about 32,000 fans. The Nankai Hawks called it home until 1988.",
+        "Then came the pop stars →"
+      ]
+    ],
+    [
+      "1987",
+      "Madonna and Michael Jackson",
+      [
+        "Both played Osaka Stadium in 1987. Madonna even opened her Who's That Girl world tour here.",
+        "Next, the field filled with houses →"
+      ]
+    ],
+    [
+      "THE 1990S",
+      "A ballpark full of model houses",
+      [
+        "After baseball, the stadium hosted a housing expo: model homes on the field, with fake streets, street lights and parked cars.",
+        "So how did a park grow here? →"
+      ]
+    ],
+    [
+      "TODAY",
+      "A canyon with a hill on top",
+      [
+        "Jerde cut a curving \"canyon\" through the mall. Above it, the Parks Garden climbs eight levels, with streams, ponds and about 500 plant species."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/150328_Namba_Parks_Osaka_Japan02s5.jpg",
+    "credit": "Photo: 663highland / Wikimedia Commons, CC BY 2.5"
+  },
+  "caption": "The Osaka shopping mall with a hillside park on its roof 🇯🇵\n\nNamba Parks opened in 2003 where Osaka Stadium once stood. The Nankai Hawks played there, Madonna and Michael Jackson gave concerts, and in the 1990s the field was full of model houses. Now a garden climbs eight levels above the shops.\n\nWould you rather shop or climb to the top first? 👇\n\n#mallsoftheworld #nambaparks #osaka #japan #rooftopgarden",
+  "address": "Namba Parks\n2-10-70 Nambanaka, Naniwa-ku, Osaka, Japan",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Namba_Parks",
+    "https://jerde.com/projects/7917/namba-parks",
+    "https://www.obayashi.co.jp/chronicle/works/52300.html",
+    "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000599/599047/41_NAMBAPARKS.pdf",
+    "https://osaka-info.jp/en/spot/namba-parks/",
+    "https://en.wikipedia.org/wiki/Osaka_Stadium",
+    "https://soranews24.com/2016/01/12/whats-going-on-in-this-old-photo-of-the-now-demolished-osaka-stadium/",
+    "https://www.amusingplanet.com/2018/03/osaka-stadiums-housing-expo.html",
+    "https://commons.wikimedia.org/wiki/File:150328_Namba_Parks_Osaka_Japan02s5.jpg"
+  ]
+}

@@ -120,7 +120,7 @@ def run(c): subprocess.run(c, check=True)
 fade = 0.4
 durs = [3.0] + [5.0] * (len(slides) - 2) + [3.0]
 total = sum(durs) - (len(slides) - 1) * fade
-tracks = sorted(glob.glob(os.path.join(root, "music", "*.mp3")) + glob.glob(os.path.join(root, "music", "*.m4a")))
+tracks = sorted(glob.glob(os.path.join(root, "own-music", "*.mp3")))
 music = f"{tmp}/music.m4a"
 if tracks:
     tr = tracks[int(m["date"].replace("-", "")) % len(tracks)]

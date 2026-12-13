@@ -36,7 +36,7 @@ This run follows RUN.md steps 0-9 (research, photo, JSON, build, check, push) wi
    text = NEW wording (not a copy of post 2 or 3), max 300 characters INCLUDING the credit line, 1 hashtag.
 5. **Pinterest video** at times.reel + 90 min: media = the same reel URL, pinterestData as in 1 but with a NEW pinTitle
    (different angle on the mall, max 100 chars), text = short SEO description (e.g. "<N> seconds on <Mall> in <City>: ...")
-   + 3 hashtags + credit. The reel music is royalty-free (Pixabay/bombinsound etc.), so the same file may be used on all platforms.
+   + 3 hashtags + credit. MUSIC (Lars 13.12.2026, after Pinterest muted pins because their audio fingerprinting matched Pixabay tracks): the reel must use ONLY a track from own-music/ (own generated music, no third-party rights) – never music/ (Pixabay). Build the reel with an own-music track (or replace the audio afterwards: copy the video stream, add the own track with fade in 0.6 s / fade out 1.5 s, volume 0.85), never the same track on two consecutive days; then the same file is used on all platforms.
 If one platform fails, still schedule the others and log the error.
 
 ## Step 11

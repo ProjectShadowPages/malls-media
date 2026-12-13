@@ -7,7 +7,7 @@ here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(here)
 d = os.path.join(root, "media", date); frames = [os.path.join(d, f) for f in files]
 dur, fade = 5.5, 0.4  # Lars 26.11.: 2 s longer per story, so the text can be read
 total = len(frames) * dur - (len(frames) - 1) * fade
-tracks = sorted(glob.glob(os.path.join(root, "music", "*.mp3")) + glob.glob(os.path.join(root, "music", "*.m4a")))
+tracks = sorted(glob.glob(os.path.join(root, "own-music", "*.mp3")))
 music = "/tmp/news_music.m4a"
 def run(c): subprocess.run(c, check=True)
 if tracks:

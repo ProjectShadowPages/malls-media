@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "slug": "puntacarretas",
+  "name": "Punta Carretas Shopping",
+  "city": "Montevideo",
+  "country": "Uruguay",
+  "flag": "uruguay",
+  "accent": [90, 180, 240],
+  "icon": "roof",
+  "cover": [
+    "THIS MALL",
+    "USED TO BE",
+    "*A PRISON"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A prison from 1915 to 1986",
+      [
+        "In Montevideo's Punta Carretas area",
+        "Built with 400 cells",
+        "Scene of two tunnel escapes",
+        "A mall since 1994 →"
+      ]
+    ],
+    [
+      "1931",
+      "A tunnel from a charcoal shop",
+      [
+        "Anarchists escaped through a tunnel dug from a firewood and charcoal business to the prison bathrooms.",
+        "40 years later, another tunnel →"
+      ]
+    ],
+    [
+      "SEPTEMBER 1971",
+      "111 prisoners, one tunnel",
+      [
+        "106 Tupamaro guerrillas and 5 other prisoners crawled through a tunnel of about 40 m. It came up in a living room across the street.",
+        "One of them later led Uruguay →"
+      ]
+    ],
+    [
+      "THE ESCAPEE",
+      "A future president got out",
+      [
+        "José \"Pepe\" Mujica was one of the Tupamaros who escaped in 1971. He was Uruguay's president from 2010 to 2015.",
+        "So what became of the prison? →"
+      ]
+    ],
+    [
+      "TODAY",
+      "Shopping behind the prison arch",
+      [
+        "The mall opened in 1994, designed by architects Juan Carlos López and Casildo Rodríguez. The prison's arch and outer facade are still there."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Punta_Carretas_shopping.JPG",
+    "credit": "Photo: Ypsilon from Finland / Wikimedia Commons, CC0"
+  },
+  "caption": "This Montevideo shopping mall used to be a prison 🇺🇾\n\nPunta Carretas opened as a prison in 1915. In 1971, 111 prisoners crawled out through a tunnel of about 40 m, among them a future president of Uruguay. It closed in 1986 and opened as a mall in 1994, behind the old prison arch.\n\nWould you shop inside a former prison? 👇\n\n#mallsoftheworld #puntacarretas #montevideo #uruguay #prisonhistory",
+  "address": "Punta Carretas Shopping\nJosé Ellauri 350, Montevideo, Uruguay",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Punta_Carretas_Shopping",
+    "https://en.wikipedia.org/wiki/Punta_Carretas",
+    "https://mvdaudiovisual.montevideo.gub.uy/en/node/241",
+    "https://time.com/archive/6843837/uruguay-the-tupamaros-tunnel-out",
+    "https://www.infobae.com/america/america-latina/2021/09/06/a-50-anos-de-la-operacion-el-abuso-un-tunel-una-prision-y-la-mitica-fuga-de-106-guerrilleros-uruguayos/",
+    "https://www.elobservador.com.uy/5-momentos-la-vida-jose-pepe-mujica-relatados-el-mismo-la-bbc-y-un-pedido-su-muerte-n5999221",
+    "https://commons.wikimedia.org/wiki/File:Punta_Carretas_shopping.JPG"
+  ]
+}

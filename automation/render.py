@@ -138,6 +138,21 @@ def flag(kind, w=300, h=200):
         e.line([c, c - r*0.15, c, c + r*0.2], fill=brown, width=max(1, int(q*0.012)))
         e.line([c - r*0.28, c + r*0.45, c + r*0.28, c + r*0.45], fill=brown, width=max(1, int(q*0.018)))
         sun = sun.resize((q // S, q // S), Image.LANCZOS); im.paste(sun, ((w - sun.width) // 2, (h - sun.height) // 2))
+    elif kind == "uruguay":  # 9 white/blue stripes (white top and bottom), white square canton (5 stripes high) with gold Sun of May (16 rays, face)
+        blue, gold, brown = (0, 56, 168), (252, 209, 22), (125, 64, 14)
+        for i in range(1, 9, 2): d.rectangle([0, i*h/9, w, (i+1)*h/9], fill=blue)
+        cs = h * 5 / 9; d.rectangle([0, 0, cs, cs], fill=WHITE)
+        S = 8; q = int(cs) * S; sun = Image.new("RGB", (q, q), WHITE); e = ImageDraw.Draw(sun)
+        c, r = q / 2, q * 0.17
+        for k in range(16):  # straight and wavy rays alternate on the real flag; drawn as long / slightly shorter triangles
+            a = math.radians(-90 + k * 22.5); ln = q * (0.42 if k % 2 == 0 else 0.36)
+            e.polygon([(c + r*math.cos(a - 0.2), c + r*math.sin(a - 0.2)), (c + ln*math.cos(a), c + ln*math.sin(a)),
+                       (c + r*math.cos(a + 0.2), c + r*math.sin(a + 0.2))], fill=gold, outline=brown)
+        e.ellipse([c - r, c - r, c + r, c + r], fill=gold, outline=brown, width=max(1, int(q*0.012)))
+        for sg in (-1, 1): e.ellipse([c + sg*r*0.38 - r*0.12, c - r*0.28, c + sg*r*0.38 + r*0.12, c - r*0.08], fill=brown)
+        e.line([c, c - r*0.15, c, c + r*0.2], fill=brown, width=max(1, int(q*0.012)))
+        e.line([c - r*0.28, c + r*0.45, c + r*0.28, c + r*0.45], fill=brown, width=max(1, int(q*0.018)))
+        sun = sun.resize((int(cs), int(cs)), Image.LANCZOS); im.paste(sun, (0, 0))
     elif kind == "malaysia":  # 14 red/white stripes, blue canton (8 stripes high, half wide), yellow crescent + 14-point star
         red, blue, yel = (204, 0, 1), (1, 0, 102), (255, 204, 0)
         for i in range(0, 14, 2): d.rectangle([0, i*h/14, w, (i+1)*h/14], fill=red)

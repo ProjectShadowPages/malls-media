@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "slug": "ibnbattutamall",
+  "name": "Ibn Battuta Mall",
+  "city": "Dubai",
+  "country": "UAE",
+  "flag": "uae",
+  "accent": [235, 180, 60],
+  "icon": "dome",
+  "cover": [
+    "WALK FROM",
+    "SPAIN TO CHINA",
+    "*IN ONE MALL"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A themed mall in southwest Dubai",
+      [
+        "Opened on 4 April 2005",
+        "Six courts, six regions",
+        "1,300 m from end to end",
+        "Named after a real traveller →"
+      ]
+    ],
+    [
+      "THE TRAVELLER",
+      "Ibn Battuta, 14th-century explorer",
+      [
+        "He travelled around 117,000 km over 30 years. The courts are themed on places he visited: Andalusia, Tunisia, Egypt, Persia, India and China.",
+        "Now look up in Persia →"
+      ]
+    ],
+    [
+      "PERSIA COURT",
+      "Coffee under a Persian dome",
+      [
+        "In the Persia Court, a Starbucks sits beneath a tiled dome hung with a giant lantern.",
+        "India's court is even stranger →"
+      ]
+    ],
+    [
+      "INDIA COURT",
+      "A clock design from 1206",
+      [
+        "A life-size, working elephant clock, built from the plans in al-Jazari's Book of Knowledge of Ingenious Mechanical Devices. Building it took five months.",
+        "And China has a ship →"
+      ]
+    ],
+    [
+      "CHINA COURT",
+      "A 24 m ship that never sails",
+      [
+        "A replica of a smaller junk from admiral Zheng He's fleet stands in the China Court, surrounded by fountains."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Starbucks_at_Ibn_Battuta_Mall_Dubai.jpg",
+    "credit": "Photo: Joi Ito / Wikimedia Commons, CC BY 2.0"
+  },
+  "caption": "The Dubai shopping mall where you walk from Spain to China 🇦🇪\n\nIbn Battuta Mall is named after the 14th-century traveller and split into six courts: Andalusia, Tunisia, Egypt, Persia, India and China. Coffee comes under a tiled Persian dome, and the India Court has a working elephant clock designed in 1206.\n\nWhich court would you walk to first? 👇\n\n#mallsoftheworld #ibnbattutamall #dubai #uae #ibnbattuta",
+  "address": "Ibn Battuta Mall\nSheikh Zayed Road, Jebel Ali 1, Dubai, UAE",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ibn_Battuta_Mall",
+    "https://gulfnews.com/uae/year-of-the-50th/ibn-battuta-mall-shopping-centre-that-lets-you-explore-new-places-1.1634648074074",
+    "https://archive.aramcoworld.com/issue/200802/edutaining.dubai.htm",
+    "https://www.atlasobscura.com/places/elephant-clock",
+    "https://www.thenationalnews.com/business/malls-of-the-uae-part-1-dubais-ibn-battuta-transports-shopping-into-voyage-of-discovery-1.74831",
+    "https://locationscout.net/united-arab-emirates/6323-persian-court-ibn-battuta-mall",
+    "https://commons.wikimedia.org/wiki/File:Starbucks_at_Ibn_Battuta_Mall_Dubai.jpg"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18",
+  "slug": "reso",
+  "name": "RÉSO Underground City",
+  "city": "Montreal",
+  "country": "Canada",
+  "flag": "canada",
+  "accent": [
+    40,
+    190,
+    180
+  ],
+  "icon": "cart",
+  "cover": [
+    "32 KM OF",
+    "TUNNELS UNDER",
+    "*MONTREAL"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A second city under downtown",
+      [
+        "RÉSO echoes réseau, French for network",
+        "About 500,000 people use it daily",
+        "More than 120 entrances",
+        "And it holds a world record →"
+      ]
+    ],
+    [
+      "GUINNESS RECORD",
+      "It took a record from Toronto",
+      [
+        "In November 2023, Guinness named RÉSO the world's largest pedestrian subway network, edging past Toronto's PATH.",
+        "It all began with one tower →"
+      ]
+    ],
+    [
+      "1962",
+      "It began above a railway pit",
+      [
+        "Place Ville Marie opened with a mall underneath, built over a railway trench north of Central Station. The metro followed in 1966.",
+        "Up top, winter can be brutal →"
+      ]
+    ],
+    [
+      "WINTER",
+      "When it's -20 °C outside",
+      [
+        "Montreal winters routinely get that cold. Down here, corridors link shops, offices, hotels, museums and universities.",
+        "Then there's a piece of Berlin →"
+      ]
+    ],
+    [
+      "SINCE 1992",
+      "A piece of the Berlin Wall",
+      [
+        "Berlin gave Montreal a 3.6 m segment of the Wall for the city's 350th birthday. It stands in the World Trade Centre Montréal."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ville_souterraine_de_Montreal_10.JPG",
+    "credit": "Photo: Jeangagnon / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "caption": "Under Montreal's snow: 32 km of tunnels linking shops 🇨🇦\n\nIt started in 1962 with one mall under Place Ville Marie. Today about 500,000 people a day use RÉSO, Montreal's underground city, and in 2023 Guinness gave it a world record that Toronto had held.\n\nCould you get through a Montreal winter without going outside? 👇\n\n#mallsoftheworld #montreal #undergroundcity #canada #quebec",
+  "address": "RÉSO (Underground City)\nDowntown Montreal, Quebec, Canada",
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/71969-largest-underground-shopping-complex",
+    "https://www.accuweather.com/en/travel/where-is-everybody-inside-canadas-invisible-underworlds/1864699",
+    "https://en.wikipedia.org/wiki/Underground_City,_Montreal",
+    "https://www.mtl.org/en/what-to-do/heritage-and-architecture/underground-pedestrian-network",
+    "https://meet.mtl.org/en/blog/underground-city-RESO",
+    "https://artpublicmontreal.ca/en/oeuvre/berlin-wall-segment/",
+    "https://www.toronto.ca/explore-enjoy/visitor-services/path-torontos-downtown-pedestrian-walkway/",
+    "https://commons.wikimedia.org/wiki/File:Ville_souterraine_de_Montreal_10.JPG"
+  ]
+}

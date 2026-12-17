@@ -37,6 +37,11 @@ This run follows RUN.md steps 0-9 (research, photo, JSON, build, check, push) wi
 5. **Pinterest video** at times.reel + 90 min: media = the same reel URL, pinterestData as in 1 but with a NEW pinTitle
    (different angle on the mall, max 100 chars), text = short SEO description (e.g. "<N> seconds on <Mall> in <City>: ...")
    + 3 hashtags + credit. MUSIC (Lars 13.12.2026, after Pinterest muted pins because their audio fingerprinting matched Pixabay tracks): the reel must use ONLY a track from own-music/ (own generated music, no third-party rights) – never music/ (Pixabay). Build the reel with an own-music track (or replace the audio afterwards: copy the video stream, add the own track with fade in 0.6 s / fade out 1.5 s, volume 0.85), never the same track on two consecutive days; then the same file is used on all platforms.
+ALT TEXT (Lars 17.12.2026): posts 1, 2, 4 and 5 carry "mediaAltText", one entry per media item, in English, plain and factual, no hashtags:
+   post 1 (Pinterest image) = ["Cover slide for <Mall>, <City>, <Country>: photo of <what the photo shows>. Headline: <hook>."];
+   post 2 (Bluesky images) = one text per JPEG in the same order (cover as in post 1; each content slide: "<slide heading>. <slide text>");
+   posts 4 and 5 (videos) = ["Short video about <Mall>, <City>, <Country>: <hook>. Text slides with facts over a photo of <what the photo shows>."].
+   YouTube (post 3) gets none. If Metricool rejects alt text on a video post, schedule that post again without mediaAltText and log it. The independent check also checks that the alt texts match the images.
 If one platform fails, still schedule the others and log the error.
 
 ## Step 11

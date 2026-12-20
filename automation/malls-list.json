@@ -370,6 +370,11 @@
       "name": "Leadenhall Market",
       "city": "London",
       "country": "UK"
+    },
+    {
+      "name": "Dixie Square Mall",
+      "city": "Harvey, Illinois",
+      "country": "USA"
     }
   ]
 }

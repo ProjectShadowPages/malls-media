@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-23",
+  "slug": "dixie-square-mall",
+  "name": "Dixie Square Mall",
+  "city": "Harvey, Illinois",
+  "country": "USA",
+  "flag": "usa",
+  "accent": [
+    80,
+    170,
+    235
+  ],
+  "icon": "cart",
+  "cover": [
+    "THE BLUES",
+    "BROTHERS DROVE",
+    "*THROUGH HERE"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A mall south of Chicago",
+      [
+        "Opened in 1966",
+        "Built on a former golf course",
+        "About 600,000 sq ft",
+        "Then it went dark →"
+      ]
+    ],
+    [
+      "THE DECLINE",
+      "Dead after barely a decade",
+      [
+        "Its doors shut for good in 1978 or 1979; sources differ on the exact year.",
+        "Then Hollywood moved in →"
+      ]
+    ],
+    [
+      "THE FILM",
+      "Already empty when filming began",
+      [
+        "In 1979 the closed mall became the set of the famous car chase in The Blues Brothers, released in 1980.",
+        "Then the Bluesmobile crashed in →"
+      ]
+    ],
+    [
+      "THE CHASE",
+      "Through the shop windows",
+      [
+        "Jake and Elwood smash the Bluesmobile through storefronts and displays, with police cars right behind them.",
+        "Then came decades of decay →"
+      ]
+    ],
+    [
+      "THE END",
+      "A ruin for over 30 years",
+      [
+        "Vandals and asbestos left it rotting. Demolition began in 2012, backed by $4 million in federal funds. In 2020 the site was still an empty lot."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Dixie_Square_Mall_exterior.jpg",
+    "credit": "Photo: A Syn / Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "caption": "The Blues Brothers drove through this Illinois mall 🇺🇸\n\nDixie Square Mall in Harvey opened in 1966 and was empty by 1979. That year it became the set of the movie's famous car chase, then sat as a ruin until it was demolished in 2012.\n\nDo you remember the mall chase scene? 👇\n\n#mallsoftheworld #deadmalls #bluesbrothers #illinois #chicagoland",
+  "address": "Dixie Square Mall (demolished)\n15151 Dixie Highway, Harvey, Illinois, USA",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dixie_Square_Mall",
+    "https://www.nbcnews.com/news/amp/wbna46401919",
+    "https://www.npr.org/2012/02/17/147031553/mall-in-blues-brothers-to-be-demolished",
+    "https://cbsnews.com/chicago/news/demolition-of-famed-blues-brothers-mall-may-begin-this-week",
+    "https://abc7.com/archive/8518061",
+    "https://www.inkl.com/news/harvey-looks-to-finish-what-jake-and-elwood-started",
+    "https://www.deadmalls.com/malls/dixie_square_mall.html",
+    "https://commons.wikimedia.org/wiki/File:Dixie_Square_Mall_exterior.jpg"
+  ],
+  "end_question": "Would you have explored it?"
+}

@@ -379,7 +379,7 @@ def end_slide(m, n):
         d.text(((W - d.textlength(l, font=f))/2, y), l, font=f, fill=WHITE); y += 86
     y += 30; d.rectangle([W/2 - 90, y, W/2 + 90, y + 8], fill=m["accent"]); y += 50
     f2 = font("SemiBold", 44)
-    for l in ["@malls_oftheworld", "Would you visit?"]:  # neutral since IG ban 28.11. (YouTube/Pinterest/Bluesky)
+    for l in ["@malls_oftheworld", m.get("end_question", "Would you visit?")]:  # neutral since IG ban 28.11.; optional per-mall "end_question" (e.g. demolished malls, 23.12.2026)
         d.text(((W - d.textlength(l, font=f2))/2, y), l, font=f2, fill=WHITE); y += 66
     footer(d, n, n, m["accent"]); return im
 

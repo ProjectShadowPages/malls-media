@@ -360,6 +360,11 @@
       "name": "Royal Arcade",
       "city": "Melbourne",
       "country": "Australia"
+    },
+    {
+      "name": "New Century Global Center",
+      "city": "Chengdu",
+      "country": "China"
     }
   ]
 }

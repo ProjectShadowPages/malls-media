@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-26",
+  "slug": "shopping-eldorado",
+  "name": "Shopping Eldorado",
+  "city": "São Paulo",
+  "country": "Brazil",
+  "flag": "brazil",
+  "accent": [
+    140,
+    200,
+    80
+  ],
+  "icon": "roof",
+  "cover": [
+    "THIS MALL",
+    "GROWS",
+    "VEGETABLES",
+    "*ON ITS ROOF"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "One of São Paulo's first big malls",
+      [
+        "In Pinheiros, São Paulo, Brazil",
+        "On Avenida Rebouças",
+        "Opened in 1981",
+        "Now follow the leftovers →"
+      ]
+    ],
+    [
+      "THE FOOD COURT",
+      "10,000 meals a day",
+      [
+        "That's roughly how many its food court served, reports said. Staff learned to sort the food waste from the rest.",
+        "Then it went somewhere new →"
+      ]
+    ],
+    [
+      "THE COMPOST",
+      "Leftovers turned into compost",
+      [
+        "The food waste is composted. Workers add enzymes to kill bacteria and speed up the process.",
+        "Then the planting begins →"
+      ]
+    ],
+    [
+      "THE ROOF",
+      "A vegetable garden since 2012",
+      [
+        "The compost feeds a garden on the mall's roof: lettuce, tomatoes and eggplant, grown without pesticides.",
+        "So who gets to eat it? →"
+      ]
+    ],
+    [
+      "THE HARVEST",
+      "Free vegetables for the staff",
+      [
+        "Mall employees get the harvest for free and can take it home."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Eldorado_shopping_in_S%C3%A3o_Paulo.jpg",
+    "credit": "Photo: Wilfredo Rodríguez / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "This São Paulo mall grows vegetables on its roof 🇧🇷\n\nShopping Eldorado has been open since 1981. Since 2012, leftovers from its food court have been composted and used to grow lettuce, tomatoes and eggplant up top. Employees take the harvest home for free.\n\nWould you eat a salad grown on a mall roof? 👇\n\n#mallsoftheworld #saopaulo #brazil #rooftopgarden #compost",
+  "address": "Shopping Eldorado\nAv. Rebouças, 3970, Pinheiros, São Paulo, Brazil",
+  "sources": [
+    "https://learningenglish.voanews.com/a/mall-in-brazil-compost-to-reduce-carbon-footprint/2925784.html",
+    "https://www.torontomu.ca/carrotcity/board_pages/rooftops/Shopping_Eldorado.html",
+    "https://www.thecivilengineer.org/news/shopping-mall-in-brazil-recycles-all-food-waste-by-growing-vegetables-on-its-roof",
+    "https://www.saopaulo.sp.leg.br/blog/sustentabilidade-projeto-de-shopping-vai-alem-telhado-verde/",
+    "https://forbes.com.br/forbesesg/2022/06/brandvoice-shopping-eldorado-alem-das-compras/",
+    "https://audiala.com/en/brazil/sao-paulo/eldorado-shopping-centre",
+    "https://comerciosaopaulo.com.br/shopping-eldorado-em-sao-paulo-sp-guia-completo/",
+    "https://comerciosaopaulo.com.br/10-shoppings-mais-antigos-do-estado-de-sao-paulo/",
+    "https://www.diariodolitoral.com.br/diario-mais/tradicional-shopping-de-sp-produz-40-mil-hortalicas-no-telhado/",
+    "https://commons.wikimedia.org/wiki/File:Eldorado_shopping_in_S%C3%A3o_Paulo.jpg"
+  ]
+}

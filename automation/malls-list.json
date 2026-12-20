@@ -390,6 +390,11 @@
       "name": "Shopping Eldorado",
       "city": "São Paulo",
       "country": "Brazil"
+    },
+    {
+      "name": "Eastgate Centre",
+      "city": "Harare",
+      "country": "Zimbabwe"
     }
   ]
 }

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-27",
+  "slug": "eastgate-centre",
+  "name": "Eastgate Centre",
+  "city": "Harare",
+  "country": "Zimbabwe",
+  "flag": "zimbabwe",
+  "accent": [
+    215,
+    150,
+    70
+  ],
+  "icon": "box",
+  "cover": [
+    "THIS MALL WAS",
+    "INSPIRED BY",
+    "*TERMITE MOUNDS"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Shops below, offices above",
+      [
+        "In central Harare, Zimbabwe",
+        "Opened in 1996",
+        "Nine storeys tall",
+        "Its big idea came from nature →"
+      ]
+    ],
+    [
+      "THE IDEA",
+      "Architect Mick Pearce's model",
+      [
+        "In nature, termite mounds are aired by a network of tunnels. Pearce used that idea to ventilate and cool the building naturally.",
+        "So how does it breathe? →"
+      ]
+    ],
+    [
+      "THE CHIMNEYS",
+      "48 brick chimneys",
+      [
+        "Large fans low in the building push in fresh air. Warm air rises and escapes through the chimneys.",
+        "And the energy bill? →"
+      ]
+    ],
+    [
+      "THE SAVINGS",
+      "90% less energy, engineers say",
+      [
+        "Its engineers at Arup say the design needs 90% less energy for heating and cooling than a conventional building.",
+        "Now look at the walls →"
+      ]
+    ],
+    [
+      "THE WALLS",
+      "Patterns from Great Zimbabwe",
+      [
+        "The masonry patterns were inspired by the stone walls of Great Zimbabwe, the medieval ruins in south-eastern Zimbabwe."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Eastgate_Centre%2C_Harare%2C_Zimbabwe.jpg",
+    "credit": "Photo: David Brazier / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "caption": "This shopping mall in Harare was inspired by termite mounds 🇿🇼\n\nEastgate Centre opened in 1996. Fans pull fresh air in, and 48 brick chimneys on top let warm air out. Its engineers say it needs 90% less energy for heating and cooling than a conventional building.\n\nWould you visit a mall inspired by termites? 👇\n\n#mallsoftheworld #harare #zimbabwe #biomimicry #greenbuilding",
+  "address": "Eastgate Centre\nCentral business district, Harare, Zimbabwe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eastgate_Centre,_Harare",
+    "https://www.arup.com/projects/eastgate",
+    "https://www.ipsnews.net/1996/06/architecture-zimbabwe-termites-inspire-new-office-complex/",
+    "https://www.weforum.org/stories/climate-action/termite-mounds-sustainable-architecture/",
+    "https://www.lonelyplanet.com/points-of-interest/eastgate-centre/1297165",
+    "https://en.wikipedia.org/wiki/Mick_Pearce",
+    "https://nautil.us/the-termite-and-the-architect-234706/",
+    "https://pindula.co.zw/Eastgate_Centre",
+    "https://commons.wikimedia.org/wiki/File:Eastgate_Centre,_Harare,_Zimbabwe.jpg"
+  ]
+}

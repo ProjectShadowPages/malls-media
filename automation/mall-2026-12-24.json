@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-24",
+  "slug": "lotte-world",
+  "name": "Lotte World",
+  "city": "Seoul",
+  "country": "South Korea",
+  "flag": "south korea",
+  "accent": [
+    255,
+    122,
+    92
+  ],
+  "icon": "dome",
+  "cover": [
+    "ONCE CALLED",
+    "THE WORLD'S",
+    "LARGEST INDOOR",
+    "*THEME PARK"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Rides, shops and a hotel",
+      [
+        "Opened in Jamsil, Seoul, in 1989",
+        "Indoor park: Lotte World Adventure",
+        "Shopping mall and hotel in the complex",
+        "Now look up →"
+      ]
+    ],
+    [
+      "THE ROOF",
+      "Daylight through a glass roof",
+      [
+        "A glass dome covers most of the ceiling of the indoor park and lets natural light in.",
+        "And there is ice below →"
+      ]
+    ],
+    [
+      "THE RINK",
+      "Ice skating below the rides",
+      [
+        "An ice rink sits on the third basement floor of Lotte World Adventure, the indoor theme park.",
+        "Then step outside to the lake →"
+      ]
+    ],
+    [
+      "THE CASTLE",
+      "A castle on Seokchon Lake",
+      [
+        "The outdoor part, Magic Island, sits in Seokchon Lake, with a fairy-tale castle at the water's edge.",
+        "But is it still the biggest? →"
+      ]
+    ],
+    [
+      "THE RECORD",
+      "No longer number one",
+      [
+        "Lotte World was long called the world's largest indoor theme park. Since 2023, Guinness has listed Chimelong Spaceship in Zhuhai, China, as the largest."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Lotte_World.jpg",
+    "credit": "Photo: SJ Yang / Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "caption": "Seoul's Lotte World was once called the world's largest indoor theme park 🇰🇷\n\nIt opened in Jamsil in 1989, in a complex with a shopping mall, a department store and a hotel. Under its glass roof you find rides, and below them an ice rink.\n\nWould you go skating or ride the rides first? 👇\n\n#mallsoftheworld #lotteworld #seoul #southkorea #themepark",
+  "address": "Lotte World Adventure\n240 Olympic-ro, Songpa-gu, Seoul, South Korea",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lotte_World",
+    "https://themeparkinsider.com/flume/201411/4287",
+    "https://www.nomadotravel.app/en/attractions/lotte-world-adventure",
+    "https://www.ivisitkorea.com/one-of-koreas-top-theme-parks-lotte-world",
+    "https://www.lonelyplanet.com/south-korea/seoul/gangnam-and-jamsil/attractions/lotte-world/a/poi-sig/391937/1325855",
+    "https://www.afar.com/places/lotte-world-seoul",
+    "https://www.guinnessworldrecords.com/world-records/108068-largest-indoor-theme-park",
+    "https://commons.wikimedia.org/wiki/File:Lotte_World.jpg"
+  ]
+}

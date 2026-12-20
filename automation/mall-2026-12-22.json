@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-22",
+  "slug": "leadenhall-market",
+  "name": "Leadenhall Market",
+  "city": "London",
+  "country": "UK",
+  "flag": "uk",
+  "accent": [
+    40,
+    190,
+    180
+  ],
+  "icon": "roof",
+  "cover": [
+    "HARRY POTTER",
+    "SCENES WERE",
+    "*FILMED HERE"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A covered market in the City of London",
+      [
+        "Poultry market by 1321",
+        "Today's building: 1881",
+        "Grade II* listed since 1972",
+        "And a film star →"
+      ]
+    ],
+    [
+      "THE FILM",
+      "Harry Potter's way in",
+      [
+        "In Harry Potter and the Philosopher's Stone (2001), the market stands in for the London street Harry and Hagrid walk to reach the Leaky Cauldron.",
+        "The door is still there →"
+      ]
+    ],
+    [
+      "THE DOOR",
+      "42 Bull's Head Passage",
+      [
+        "The doorway at this address was filmed as the entrance to the Leaky Cauldron in Philosopher's Stone. Today it's painted blue, not black as in the film.",
+        "But the market is far older →"
+      ]
+    ],
+    [
+      "THE HISTORY",
+      "Built on Roman London",
+      [
+        "Londinium's basilica and forum stood here. Dick Whittington took the lease in 1408 and acquired the site in 1411.",
+        "Then came the Victorian makeover →"
+      ]
+    ],
+    [
+      "THE ARCHITECT",
+      "Same architect as Tower Bridge",
+      [
+        "Sir Horace Jones rebuilt the market in 1881 and also designed Tower Bridge. The gold paint on the pillars is real gold leaf."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Mercado_Leadenhall%2C_Londres%2C_Inglaterra%2C_2014-08-07%2C_DD_049.JPG",
+    "credit": "Photo: Diego Delso / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "This London market was a Harry Potter filming location 🇬🇧\n\nLeadenhall Market in the City of London appears in Harry Potter and the Philosopher's Stone (2001). The ornate building is from 1881, but there was a market here by 1321.\n\nWould you go looking for the Leaky Cauldron door? 👇\n\n#mallsoftheworld #london #leadenhallmarket #harrypotterlocations #cityoflondon",
+  "address": "Leadenhall Market\nGracechurch Street, City of London, UK",
+  "sources": [
+    "https://leadenhallmarket.co.uk/wp-content/uploads/2021/07/Leadenhall-tour.pdf",
+    "https://www.visitlondon.com/blog/leadenhall-market-guide",
+    "https://historicengland.org.uk/listing/the-list/list-entry/1286182",
+    "https://www.atlasobscura.com/places/leadenhall-market",
+    "https://www.britainexpress.com/attractions.htm?attraction=3304",
+    "https://commons.wikimedia.org/wiki/File:Mercado_Leadenhall,_Londres,_Inglaterra,_2014-08-07,_DD_049.JPG"
+  ]
+}

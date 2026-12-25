@@ -72,3 +72,4 @@
 
 - 2026-12-21 | Write test from a scheduled task (Lars 21.12.2026): push OK, nothing posted or scheduled
 - 2026-12-23 HmbBfDI (Az. J5/01.01-7886/2026, Dr. Hagen) hat die Beschwerde geschlossen: Kontosperre nicht in Zuständigkeit der Datenschutzaufsicht; DSGVO-Beschwerde erst wieder möglich, wenn Sperre aufgehoben ist. Verweist auf Zivilweg oder User Rights GmbH. Unser Vorgehen bleibt: Ergebnis Appeals Centre Europe abwarten (eingereicht 28.11.), User Rights nur falls ACE scheitert (keine parallele Streitbeilegung).
+- 2026-12-25 TikTok-Konto für Football Clubs of the World von Lars angelegt (Eingewöhnung ca. 1 Woche, nichts posten). Metricool-Verbindung (Marke 8567668, Typ persönlich) und Start 1 Video/Tag ca. 02.01.2027.

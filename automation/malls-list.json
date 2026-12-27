@@ -425,6 +425,11 @@
       "name": "New World Mall",
       "city": "Bangkok",
       "country": "Thailand"
+    },
+    {
+      "name": "Centro Vasco da Gama",
+      "city": "Lisbon",
+      "country": "Portugal"
     }
   ]
 }

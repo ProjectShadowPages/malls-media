@@ -395,6 +395,11 @@
       "name": "Eastgate Centre",
       "city": "Harare",
       "country": "Zimbabwe"
+    },
+    {
+      "name": "Grand Canal Shoppes",
+      "city": "Las Vegas",
+      "country": "USA"
     }
   ]
 }

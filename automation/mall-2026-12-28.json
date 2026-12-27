@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-28",
+  "slug": "grand-canal-shoppes",
+  "name": "Grand Canal Shoppes",
+  "city": "Las Vegas",
+  "country": "USA",
+  "flag": "usa",
+  "accent": [
+    225,
+    95,
+    145
+  ],
+  "icon": "wave",
+  "cover": [
+    "THIS MALL HAS",
+    "GONDOLAS ON AN",
+    "*INDOOR CANAL"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Venice inside The Venetian",
+      [
+        "Opened in Las Vegas in 1999",
+        "Part of The Venetian Resort",
+        "Around 160 stores inside",
+        "And there's water inside →"
+      ]
+    ],
+    [
+      "THE CANAL",
+      "A quarter-mile Grand Canal",
+      [
+        "Gondolas glide down an indoor canal past shops, bridges and street lanterns.",
+        "Now guess which floor it's on →"
+      ]
+    ],
+    [
+      "THE FLOOR",
+      "A canal on the 2nd level",
+      [
+        "The canal and its shops sit on level two of The Venetian Resort, above the casino floor.",
+        "Then look up →"
+      ]
+    ],
+    [
+      "THE SKY",
+      "A sky painted on the ceiling",
+      [
+        "Above the cobblestone walkways, lit ceilings are painted like a blue sky with clouds.",
+        "And who steers the boats? →"
+      ]
+    ],
+    [
+      "THE GONDOLIERS",
+      "Gondoliers who sing",
+      [
+        "In striped shirts and straw hats, they sing as they steer. A shared boat seats up to four guests."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Las_vegas_2016_Gondola_rides_%28The_Venetian%29_%281%29.JPG",
+    "credit": "Photo: Pierre André / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "This Las Vegas mall has gondolas on an indoor canal 🇺🇸\n\nThe Grand Canal Shoppes at The Venetian opened in 1999. A quarter-mile canal runs through the mall on the resort's second level, under ceilings painted like a blue sky, and gondoliers sing as they steer.\n\nWould you shop here or take the gondola? 👇\n\n#mallsoftheworld #lasvegas #thevenetian #gondola #indoorcanal",
+  "address": "Grand Canal Shoppes\n3327-3377 Las Vegas Blvd S, Las Vegas, NV, USA",
+  "sources": [
+    "https://www.venetianlasvegas.com/shops/grand-canal-shoppes.html",
+    "https://www.venetianlasvegas.com/resort/attractions/gondola-rides.html",
+    "https://www.visitlasvegas.com/experience/post/take-a-gondola-ride-at-the-venetian-resort-las-vegas/",
+    "https://www.frommers.com/destinations/las-vegas/shopping/the-grand-canal-shoppes",
+    "https://wikiwand.com/en/Grand_Canal_Shoppes",
+    "https://www.hyatt.com/the-venetian-resort-las-vegas/en-US/our-story/gondolas-and-resort-shops",
+    "https://commons.wikimedia.org/wiki/File:Las_vegas_2016_Gondola_rides_(The_Venetian)_(1).JPG"
+  ]
+}

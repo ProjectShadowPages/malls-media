@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-31",
+  "slug": "montecasino",
+  "name": "Montecasino",
+  "city": "Johannesburg",
+  "country": "South Africa",
+  "flag": "south africa",
+  "accent": [
+    235,
+    125,
+    65
+  ],
+  "icon": "roof",
+  "cover": [
+    "A TUSCAN",
+    "VILLAGE UNDER",
+    "*A PAINTED SKY"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Little Italy in Johannesburg",
+      [
+        "In Fourways, opened in November 2000",
+        "Built for R1.6 billion",
+        "Shops, restaurants, 15 cinemas, a casino",
+        "But first, look up →"
+      ]
+    ],
+    [
+      "THE SKY",
+      "A sky painted on the ceiling",
+      [
+        "The ceiling is painted to look like the sky. It goes from light to dark, as if the day were passing.",
+        "Now look at the houses →"
+      ]
+    ],
+    [
+      "THE LANES",
+      "Washing hangs between the houses",
+      [
+        "The lanes are built to look like an old Tuscan village. Laundry hangs on lines between the house fronts.",
+        "It took a lot of planning →"
+      ]
+    ],
+    [
+      "THE PLAN",
+      "Over 6,000 drawings",
+      [
+        "US firm Creative Kingdom designed it from over 6,000 drawings. It is named after Monte Cassino in Italy.",
+        "Later came a big stage →"
+      ]
+    ],
+    [
+      "THE TEATRO",
+      "About 1,870 seats",
+      [
+        "The Teatro opened in May 2007 with Disney's The Lion King. Today Montecasino gets over 9.3 million visitors a year."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Montecasino%2C_Johannesburg_%284281453081%29.jpg",
+    "credit": "Photo: Andy Mitchell / Wikimedia Commons, CC BY-SA 2.0"
+  },
+  "caption": "Johannesburg has a Tuscan village under a painted sky 🇿🇦\n\nMontecasino in Fourways opened in 2000 and was designed from over 6,000 drawings. Washing hangs between the house fronts, and the ceiling is painted like the sky. Next to the casino you find shops, restaurants and 15 cinemas.\n\nWould you come for the shops or for the painted sky? 👇\n\n#mallsoftheworld #johannesburg #southafrica #montecasino #fourways",
+  "address": "Montecasino\nFourways, Johannesburg, South Africa",
+  "sources": [
+    "https://www.southafrica.net/us/en/travel/article/montecasino-explore-italy-while-visiting-johannesburg",
+    "https://dailyinvestor.com/property/158298/south-africas-r1-6-billion-little-italy-with-its-own-shopping-mall-hotels-and-theatre/",
+    "https://wikiwand.com/en/Montecasino",
+    "https://commons.wikimedia.org/wiki/File:Montecasino,_Johannesburg_(4281453081).jpg"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-01",
+  "slug": "berjaya-times-square",
+  "name": "Berjaya Times Square",
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
+  "flag": "malaysia",
+  "accent": [
+    80,
+    170,
+    240
+  ],
+  "icon": "circle",
+  "cover": [
+    "A LOOPING",
+    "ROLLER COASTER",
+    "*INSIDE A MALL"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "Kuala Lumpur's giant mall",
+      [
+        "Over 1,000 shops",
+        "Opened in September 2003",
+        "Built for RM1.8 billion",
+        "Now look up, above the shops →"
+      ]
+    ],
+    [
+      "THE COASTER",
+      "800 m of track indoors",
+      [
+        "Supersonic Odyssey, built by Intamin, runs inside the mall. Its track winds between the upper floors and turns riders upside down.",
+        "It is part of a whole park →"
+      ]
+    ],
+    [
+      "THE PARK",
+      "12 rides above the shops",
+      [
+        "The ticket for Berjaya Times Square Theme Park covers 12 rides, from bumper cars to a carousel. The entrances are on levels 5 and 7.",
+        "It once had another name →"
+      ]
+    ],
+    [
+      "THE START",
+      "It opened as Cosmo's World",
+      [
+        "When the mall opened, the park was called Cosmo's World. It had 14 major rides, four of them thrill rides.",
+        "The building is a record too →"
+      ]
+    ],
+    [
+      "THE RECORD",
+      "678,000 m² of floor space",
+      [
+        "Guinness World Records lists Berjaya Times Square as the largest mixed-use building. It has a mall, the theme park and two towers with offices and a hotel."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Berjaya_Times_Square_Indoor_Theme_Park.JPG",
+    "credit": "Photo: Singaporean / Wikimedia Commons, CC0"
+  },
+  "caption": "The Kuala Lumpur mall with a looping roller coaster inside 🇲🇾\n\nAt Berjaya Times Square, the 800 m track of Supersonic Odyssey winds between the upper floors, above more than 1,000 shops. The theme park around it has 12 rides and has run since 2003.\n\nWould you ride it before or after shopping? 👇\n\n#mallsoftheworld #kualalumpur #malaysia #rollercoaster #berjayatimessquare",
+  "address": "Berjaya Times Square\n1 Jalan Imbi, Bukit Bintang, Kuala Lumpur, Malaysia",
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/81237-largest-mixed-use-building",
+    "https://www.attractionsmanagement.com/attractions-news/Worlds-largest-shopping-mall-opens-in-Malaysia/5823",
+    "https://www.thestar.com.my/business/business-news/2003/10/06/a-new-shopping-landmark-in-kl",
+    "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/Berjaya_Times_Square",
+    "https://www.parkz.com.au/attraction/supersonic-odyssey/info",
+    "https://coasterpedia.net/wiki/Berjaya_Times_Square_Theme_Park",
+    "https://rcdb.com/5129.htm",
+    "https://www.klook.com/activity/50026-berjaya-times-square-theme-park-admission-ticket-kuala-lumpur/",
+    "https://www.malaysia-traveller.com/times-square-theme-park.html",
+    "https://commons.wikimedia.org/wiki/File:Berjaya_Times_Square_Indoor_Theme_Park.JPG"
+  ]
+}

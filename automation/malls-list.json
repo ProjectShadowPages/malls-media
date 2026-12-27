@@ -400,6 +400,11 @@
       "name": "Grand Canal Shoppes",
       "city": "Las Vegas",
       "country": "USA"
+    },
+    {
+      "name": "Aqua Florya",
+      "city": "Istanbul",
+      "country": "Turkey"
     }
   ]
 }

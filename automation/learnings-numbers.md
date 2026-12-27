@@ -11,3 +11,11 @@ Data: YouTube 19 Shorts, Pinterest 32 pins, Bluesky 28 posts. Pinterest and Blue
 - Very famous / English-speaking-world malls (USA, Singapore) got more views; very local history hooks were mid-range (Punta Carretas prison 101, Terminal 21 98).
 - Average view duration and shares are low for all Shorts (shares 0); no difference by reel length or weekday visible yet.
 - Pinterest: almost no impressions (max 12, Jewel Changi); Bluesky: at most 1 like per post. Too little data for any pattern; keep posting as is.
+
+## 2026-12-27 (data 29.11.–27.12.2026, compared only posts up to 24.12.)
+Data: YouTube 21 Shorts, Pinterest 38 pins, Bluesky 38 posts. Again only YouTube gives a signal.
+- YouTube top 3: Jewel Changi waterfall (335), American Dream ski slope (261), Sunway Pyramid "guarded by a giant lion" (227); next King of Prussia (193), New South China ghost mall (161), RÉSO Montreal "32 km of tunnels" (142).
+  Bottom 3: New Century Global Center "often called the world's largest building" (24), Namba Parks roof park (24), Royal Arcade giants/bells (33).
+- Pattern holds: one big, concrete, visual thing (lion, ski slope, waterfall, 32 km of tunnels) wins. Hedged records ("often called", "once called") did poorly – if a record is not clean, lead with the concrete object instead of the record.
+- Film fame was mid-range (Leadenhall/Harry Potter 91, Dixie Square/Blues Brothers 86, still young); old-arcade/architecture angles stay weakest.
+- Pinterest: still 0–14 impressions; image pins beat video pins slightly (videos 0–2). Bluesky: max 3 likes. No time/weekday pattern; posting times unchanged.

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-30",
+  "slug": "miramar-entertainment-park",
+  "name": "Miramar Entertainment Park",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "flag": "taiwan",
+  "accent": [
+    160,
+    110,
+    240
+  ],
+  "icon": "circle",
+  "cover": [
+    "THIS MALL HAS",
+    "A FERRIS WHEEL",
+    "*ON ITS ROOF"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "A mall in Dazhi, Taipei",
+      [
+        "Opened in 2004",
+        "Shops, restaurants and cinemas",
+        "An IMAX cinema",
+        "But look up at the roof →"
+      ]
+    ],
+    [
+      "THE WHEEL",
+      "70 m across, on the roof",
+      [
+        "Taipei's tourism office calls it Taiwan's first rooftop Ferris wheel. Its 48 cabins carry up to 288 people at once.",
+        "So how long is one ride? →"
+      ]
+    ],
+    [
+      "THE RIDE",
+      "17 minutes per turn",
+      [
+        "One turn takes about 17 minutes. At the top you are roughly 100 m above the street.",
+        "Now pick your cabin →"
+      ]
+    ],
+    [
+      "THE CABINS",
+      "Two cabins are see-through",
+      [
+        "Two of the 48 cabins are transparent. To ride one, you wait in a separate queue.",
+        "And watch the sky →"
+      ]
+    ],
+    [
+      "THE VIEW",
+      "Planes from Songshan Airport",
+      [
+        "By day you can spot planes at nearby Taipei Songshan Airport. At night, 624 neon lights run three light shows."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Miramar_Ferris_Wheel%2C_Taipei%2C_2024.jpg",
+    "credit": "Photo: Another Believer / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "This Taipei shopping mall has a 70 m Ferris wheel on its roof 🇹🇼\n\nMiramar Entertainment Park in Dazhi opened in 2004. Its rooftop wheel has 48 cabins, two of them see-through, and one turn takes about 17 minutes. From the top you can watch planes at Songshan Airport.\n\nWould you ride the see-through cabin? 👇\n\n#mallsoftheworld #taipei #taiwan #ferriswheel #dazhi",
+  "address": "Miramar Entertainment Park\nNo. 20, Jingye 3rd Rd., Zhongshan Dist., Taipei City, Taiwan",
+  "sources": [
+    "https://www.taipeitimes.com/News/biz/archives/2004/05/04/2003154113",
+    "https://www.taipeitimes.com/News/feat/archives/2005/01/13/2003219253",
+    "https://www.travel.taipei/en/media/audio-guide/details/244",
+    "https://travel.taipei/en/attraction/details/710",
+    "https://funpass.travel.taipei/tour/7BL",
+    "https://www.klook.com/activity/17764-miramar-entertainment-park-ferris-wheel-taipei/",
+    "https://www.travelking.com.tw/eng/tourguide/taipei/miramar-entertainment-park.html",
+    "https://www.observationwheeldirectory.com/?p=400",
+    "https://commons.wikimedia.org/wiki/File:Miramar_Ferris_Wheel,_Taipei,_2024.jpg"
+  ]
+}

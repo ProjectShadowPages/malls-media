@@ -420,6 +420,11 @@
       "name": "Berjaya Times Square",
       "city": "Kuala Lumpur",
       "country": "Malaysia"
+    },
+    {
+      "name": "New World Mall",
+      "city": "Bangkok",
+      "country": "Thailand"
     }
   ]
 }

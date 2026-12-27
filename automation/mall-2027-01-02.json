@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-02",
+  "slug": "new-world-mall",
+  "name": "New World Mall",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "flag": "thailand",
+  "accent": [
+    60,
+    200,
+    140
+  ],
+  "icon": "fish",
+  "cover": [
+    "THIS MALL",
+    "TURNED INTO",
+    "*A FISH POND"
+  ],
+  "slides": [
+    [
+      "QUICK FACTS",
+      "An abandoned Bangkok mall",
+      [
+        "Opened in 1983 in Bang Lamphu",
+        "Built with 11 floors, only 4 approved",
+        "Closed for good in 2004",
+        "Then the rain came in →"
+      ]
+    ],
+    [
+      "THE ROOF",
+      "7 floors had to come down",
+      [
+        "The floors built without approval were removed. What was left had no roof, so rain flooded the ground floor and mosquitoes bred in the water.",
+        "Locals had an idea →"
+      ]
+    ],
+    [
+      "THE FISH",
+      "Fish to eat the mosquitoes",
+      [
+        "In the early 2000s, residents put fish into the water to eat the larvae. Carp, catfish and tilapia filled a pond of about 500 m².",
+        "Then the visitors came →"
+      ]
+    ],
+    [
+      "THE RESCUE",
+      "About 3,000 fish where shoppers walked",
+      [
+        "Crowds came to see the fish, and in 2014 the district closed the building. In January 2015, fisheries staff moved about 3,000 fish out.",
+        "And the building? →"
+      ]
+    ],
+    [
+      "TODAY",
+      "No fish, but art shows",
+      [
+        "The fish are gone and the water was drained. The empty shell was used for exhibitions again during Bangkok Design Week 2026."
+      ]
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/New_World_Department_Store_with_fish%2C_Bangkok_2012.jpg",
+    "credit": "Photo: Jesse Rockwell / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "caption": "The Bangkok mall that turned into a fish pond 🇹🇭\n\nNew World in Bang Lamphu lost its roof when its unapproved upper floors came down. Rain flooded it, and locals added fish to eat the mosquitoes. In 2015 about 3,000 fish were moved out.\n\nWould you have gone to feed them? 👇\n\n#mallsoftheworld #deadmalls #bangkok #thailand #abandonedplaces",
+  "address": "New World Mall (abandoned)\nBang Lamphu, Phra Nakhon, Bangkok, Thailand",
+  "sources": [
+    "https://en.wikipedia.org/wiki/New_World_Department_Store_(Bangkok)",
+    "https://www.bangkokpost.com/news/general/456620/fish-pulled-from-new-world-pond",
+    "https://bangkokpost.com/thailand/politics/418191",
+    "https://www.nationthailand.com/in-focus/30252160",
+    "https://www.smithsonianmag.com/smart-news/mall-bangkok-repurposed-fish-habitat-180952067/",
+    "https://www.timeout.com/bangkok/things-to-do/hear-residents-speak-first-at-new-world-malls-8-1-circuit-memory-not-nostalgia-exhibition",
+    "https://www.koktailmagazine.com/?p=28019",
+    "https://theurbanactivist.com/idea/new-world-mall-in-bangkok-could-finally-be-true-to-its-name",
+    "https://commons.wikimedia.org/wiki/File:New_World_Department_Store_with_fish,_Bangkok_2012.jpg"
+  ],
+  "end_question": "Would you have fed the fish?"
+}

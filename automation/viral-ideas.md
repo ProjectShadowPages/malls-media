@@ -14,7 +14,6 @@ Facts here are leads only: always verify on the web before posting.
 - **Weird details:** strange doors, bizarre ads, odd rules. Small, specific, surprising.
 
 ## Mall leads (not yet in malls-list.json)
-- New World Mall (Bangkok, Thailand) – abandoned mall whose flooded basement filled with fish (check current status).
 
 ## Niche research 25.11.2026 (public web only, no scraping)
 Who is big in our niche and what they do:
